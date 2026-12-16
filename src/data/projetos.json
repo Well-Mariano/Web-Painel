@@ -1,0 +1,5682 @@
+[
+ {
+  "id": 2,
+  "nome": "Data Center Recife1: Complemento Fase 1 e expansão (Fase 2) com implantação modular, anel óptico subterrâneo metropolitano, energia renovável contratada, resfriamento eficiente e operação inteligente com medição e verificação.",
+  "razao_social": "1TELECOM SERVICOS DE TECNOLOGIA EM INTERNET LTDA",
+  "nome_fantasia": "Um Telecom",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 180000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 120,
+  "empregados_atuais": 283,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 30,
+   "diretos_operacao": 45,
+   "indiretos_implantacao": 60,
+   "indiretos_operacao": 50
+  }
+ },
+ {
+  "id": 3,
+  "nome": "PROJETO SEREIAS - Produção de fertilizantes verdes para abastecimento da região do MATOPI",
+  "razao_social": "2C ENERGIA SA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 5000000000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 50,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Matões",
+    "cod_ibge": "2106607",
+    "cod_rgi": "210014"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 9500,
+   "diretos_operacao": 370,
+   "indiretos_operacao": 740
+  }
+ },
+ {
+  "id": 4,
+  "nome": "Implantação de biorefinaria (“HEFA”) de grande porte no estado da Bahia, para produção de Combustível Sustentável de Aviação (“SAF”) e Diesel Renovável (“RD”), integrada a 5 hubs agroindustriais com 178k ha de macaúba cultivada em terra degradada na Bahia e MG, para fornecimento de óleo de macaúba",
+  "razao_social": "Acelen Energia Renovável S.A.",
+  "nome_fantasia": "AR",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 20848000000.0,
+  "duracao_meses": 120,
+  "retorno_meses": 144,
+  "empregados_atuais": 290,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "São Francisco Do Conde",
+    "cod_ibge": "2929206",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 85000
+  }
+ },
+ {
+  "id": 5,
+  "nome": "AVBio – Otimização e Maximização da Carbonização Sustentável com Reaproveitamento de Gases e Redução de CH₄",
+  "razao_social": "AÇO VERDE DO BRASIL S.A",
+  "nome_fantasia": "AVB",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 519139817.0,
+  "duracao_meses": 34,
+  "retorno_meses": 72,
+  "empregados_atuais": 3034,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Açailândia",
+    "cod_ibge": "2100055",
+    "cod_rgi": "210021"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 6,
+  "nome": "Investimento - Moura",
+  "razao_social": "ACUMULADORES MOURA S A",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis",
+   "Automotivo"
+  ],
+  "orcamento": 312357600.93,
+  "duracao_meses": 24,
+  "retorno_meses": 60,
+  "empregados_atuais": 3397,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Belo Jardim",
+    "cod_ibge": "2601706",
+    "cod_rgi": "260012"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 30
+  }
+ },
+ {
+  "id": 7,
+  "nome": "Desenvolvimento e Implantação Fabril de Carretas de Cilindros de Alta Performance em Compósitos para Armazenamento e Transporte de GNC e Biometano.",
+  "razao_social": "Aeris Industria e Comercio de Equipamentos para Geração de Energia S.a",
+  "nome_fantasia": "Aeris Energy",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 95563575.44,
+  "duracao_meses": 42,
+  "retorno_meses": 54,
+  "empregados_atuais": 2458,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Caucaia",
+    "cod_ibge": "2303709",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 50
+  }
+ },
+ {
+  "id": 8,
+  "nome": "ITAVERDE -DATA CENTER VERDE ( MAIA)",
+  "razao_social": "AGES CONSULTORIA LTDA",
+  "nome_fantasia": "AGES",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 50194044.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 8,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Bacabeira",
+    "cod_ibge": "2101251",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 9,
+  "nome": "Implantação Unidade AGTech-AL: Maquinaria Agrícola, Automação e Inteligência para Irrigação Sustentável em Cultivos Semiáridos",
+  "razao_social": "AGTech Soluções Agrotecnológicas Ltda",
+  "nome_fantasia": "AGTech Soluções",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 40093193.86,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 201,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "São Miguel Dos Campos",
+    "cod_ibge": "2708600",
+    "cod_rgi": "270004"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 31,
+   "indiretos_sem_fase": 150
+  }
+ },
+ {
+  "id": 10,
+  "nome": "Factor: Plataforma Cloud-Native de IA para Otimização Energética em Data Centers com Modelo SaaS+Performance Fee",
+  "razao_social": "Aia Context Ltda",
+  "nome_fantasia": "Aia",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 10600000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 42,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 35,
+   "indiretos_sem_fase": 150
+  }
+ },
+ {
+  "id": 11,
+  "nome": "Solução Inovadora de Armazenamento de Energia em Baterias Derivada do Coprocessamento de Resíduos Orgânicos",
+  "razao_social": "AJDV ENGENHARIA S/A",
+  "nome_fantasia": "AJDV",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 29800000.0,
+  "duracao_meses": 12,
+  "retorno_meses": 66,
+  "empregados_atuais": 120,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Itabuna",
+    "cod_ibge": "2914802",
+    "cod_rgi": "290007"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 20
+  }
+ },
+ {
+  "id": 12,
+  "nome": "Green Data Center – Tecnologia Sustentável de Alto Desempenho",
+  "razao_social": "ANEXO ENERGIA ESCO GOIÁS EIRELI",
+  "nome_fantasia": "ANEXO ENERGIA",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 75600000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 64,
+  "empregados_atuais": 18,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 50,
+   "indiretos_sem_fase": 400
+  }
+ },
+ {
+  "id": 13,
+  "nome": "Modernização sustentável de planta de Insumo Farmacêutico Ativo no Piauí",
+  "razao_social": "Anidro do Brasil Extrações S.A",
+  "nome_fantasia": "Centroflora",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 29986000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 164,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 30,
+   "indiretos_sem_fase": 1000
+  }
+ },
+ {
+  "id": 14,
+  "nome": "Transformação da indústria siderúrgica brasileira com o uso de hidrogênio verde",
+  "razao_social": "ArcelorMittal Brasil S.A. (Controladora)",
+  "nome_fantasia": "AMB",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 187487867.83,
+  "duracao_meses": 60,
+  "retorno_meses": 76,
+  "empregados_atuais": 20000,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 15,
+  "nome": "INFRAESTRUTURAS SUSTENTÁVEIS PARA O NORDESTE ATRAVÉS DA PRODUÇÃO DE CIMENTOS E ARTEFATOS VERDES.",
+  "razao_social": "ArcelorMittal Pecém S.A.",
+  "nome_fantasia": null,
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 27000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 54,
+  "empregados_atuais": 2586,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 300,
+   "indiretos_operacao": 1000
+  }
+ },
+ {
+  "id": 16,
+  "nome": "Planta de Hidrogênio Verde e Amônia(Produção, Armazenamento e Distribuição)",
+  "razao_social": "Atlântico Empreendimentos Imobiliários Ltda.",
+  "nome_fantasia": "Atlântico Ltda.",
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 100000000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 48,
+  "empregados_atuais": 15,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Galinhos",
+    "cod_ibge": "2404101",
+    "cod_rgi": "240005"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 20,
+   "diretos_operacao": 12,
+   "indiretos_implantacao": 60
+  }
+ },
+ {
+  "id": 17,
+  "nome": "Nutracêuticos de ciclo renovado para intensificação da bioeconomia, saude e sustentabilidade",
+  "razao_social": "AURAQUIMICA INDUSTRIA DE MEDICAMENTOS E ALIMENTOS LTDA",
+  "nome_fantasia": "AURA INDUSTRIA FARMA",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 10000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 32,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Nossa Senhora Do Socorro",
+    "cod_ibge": "2804805",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 30,
+   "diretos_sem_fase": 20,
+   "indiretos_sem_fase": 50
+  }
+ },
+ {
+  "id": 18,
+  "nome": "Qualidade e Confiabilidade de Energia com Sistemas de Armazenamento (BESS)",
+  "razao_social": "AUREN ENERGIA S.A",
+  "nome_fantasia": "AUREN ENERGIA",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 12183680.0,
+  "duracao_meses": 24,
+  "retorno_meses": 94,
+  "empregados_atuais": 1012,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Itajuípe",
+    "cod_ibge": "2915502",
+    "cod_rgi": "290007"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 19,
+  "nome": "Ônibus a H2V em Projeto Integrado de Geração Fotovoltaica, Produção de Hidrogênio Verde e Armazenamento de Energia.",
+  "razao_social": "Auto Viação São Jose LTDA",
+  "nome_fantasia": "São José.",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 62389942.76,
+  "duracao_meses": 18,
+  "retorno_meses": 144,
+  "empregados_atuais": 675,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 20,
+  "nome": "SUPERKOM: Inovação Sustentável no Desenvolvimento de Fármacos e Ingredientes Ativos derivados de Culturas de Kombucha",
+  "razao_social": "Bahia Natural Indústria de Bebidas LTDA",
+  "nome_fantasia": "Bahia Natural",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 20886685.71,
+  "duracao_meses": 48,
+  "retorno_meses": 60,
+  "empregados_atuais": 3,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Eunápolis",
+    "cod_ibge": "2910727",
+    "cod_rgi": "290009"
+   }
+  ],
+  "empregos": {
+   "indiretos_implantacao": 50,
+   "diretos_sem_fase": 30
+  }
+ },
+ {
+  "id": 21,
+  "nome": "Biocluster Azul: Estruturação da Cadeia Produtiva de Biomoléculas Ativas Marinhas",
+  "razao_social": "Bio Fábrica de Corais LTDA",
+  "nome_fantasia": "Biofábrica de Corais",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 16500000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 51,
+  "empregados_atuais": 21,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Rio Do Fogo",
+    "cod_ibge": "2408953",
+    "cod_rgi": "240001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Trairi",
+    "cod_ibge": "2313500",
+    "cod_rgi": "230002"
+   },
+   {
+    "uf": "PE",
+    "nome": "Ipojuca",
+    "cod_ibge": "2607208",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "AL",
+    "nome": "Maragogi",
+    "cod_ibge": "2704500",
+    "cod_rgi": "270002"
+   },
+   {
+    "uf": "BA",
+    "nome": "Itaparica",
+    "cod_ibge": "2916104",
+    "cod_rgi": "290006"
+   },
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 106,
+   "indiretos_sem_fase": 85
+  }
+ },
+ {
+  "id": 22,
+  "nome": "Implantação de Planta Industrial de Biomateriais Avançados à Base de Celulose Bacteriana no Ceará",
+  "razao_social": "Biohealing Tecnologias em Biomateriais LTDA",
+  "nome_fantasia": "Biohealing",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 16700000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 48,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 30,
+   "indiretos_sem_fase": 100
+  }
+ },
+ {
+  "id": 23,
+  "nome": "Implantação de plataforma integrada de pesquisa, desenvolvimento e manufatura de biofármacos e fitoterápicos sustentáveis (CDMO Bioshield - Nordeste)",
+  "razao_social": "Bioshield LDTA",
+  "nome_fantasia": "Bioshield",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 3789172889.0,
+  "duracao_meses": 54,
+  "retorno_meses": 72,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 675,
+   "indiretos_sem_fase": 500
+  }
+ },
+ {
+  "id": 24,
+  "nome": "CENTRO DE PD&I VIPAL BORRACHAS NORDESTE",
+  "razao_social": "BORRACHAS VIPAL NORDESTE S.A.",
+  "nome_fantasia": "BORRACHAS VIPAL NORD",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 296674800.86,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 998,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Feira De Santana",
+    "cod_ibge": "2910800",
+    "cod_rgi": "290029"
+   },
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 65
+  }
+ },
+ {
+  "id": 25,
+  "nome": "Hub-as-a-Service de Engenharia e Inovação para Viabilização de Infraestruturas Compartilhadas da Cadeia Produtiva do Hidrogênio Verde no Pecém",
+  "razao_social": "BRASIL FORTESCUE SUSTAINABLE INDUSTRIES LTDA",
+  "nome_fantasia": "FORTESCUE",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 19741290.91,
+  "duracao_meses": 18,
+  "retorno_meses": 104,
+  "empregados_atuais": 26,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Caucaia",
+    "cod_ibge": "2303709",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 26,
+  "nome": "SemPow: Ecossistema tecnológico de segurança viária baseado em inteligência artificial e visão computacional embarcadas em smartphones, promovendo redução de acidentes, geração de empregos, renda colaborativa e aumento da produtividade logística, em alinhamento ao PNATRANS e à ONU.",
+  "razao_social": "Brata Servicos de Software LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 13540238.16,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Campina Grande",
+    "cod_ibge": "2504009",
+    "cod_rgi": "250005"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 27,
+  "nome": "NextGen Battery – Validação Tecnológica de Baterias de  Nova Geração com Minerais Brasileiros para Aplicações em  Armazenamento de Energia",
+  "razao_social": "Bravo Motor Company Brasil Energy S.a.",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 85718369.39,
+  "duracao_meses": 48,
+  "retorno_meses": 96,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "São Sebastião Do Passé",
+    "cod_ibge": "2929503",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 80,
+   "diretos_operacao": 3500,
+   "indiretos_operacao": 10000
+  }
+ },
+ {
+  "id": 28,
+  "nome": "Implantação de Rede Integrada para Todo o Nordeste de Data Centers Verdes Edge Utilizando Infraestrutura da Rede de Transmissão BRISANET SERVIÇOS DE TELECOMUNICAÇÕES S/A. Uma Solução para o Alto Desempenho e Baixa Latência em Processamentos de Inteligência Artificial, Dados e Armazenamento.",
+  "razao_social": "Brisanet Serviços de Telecomunicações S.A",
+  "nome_fantasia": "Brisanet",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 1898263967.71,
+  "duracao_meses": 36,
+  "retorno_meses": 149,
+  "empregados_atuais": 8642,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Pereiro",
+    "cod_ibge": "2310803",
+    "cod_rgi": "230007"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 29,
+  "nome": "Aproveitamento do mel de cacau como principal ingrediente de biofármacos sustentáveis e de fonte renovável",
+  "razao_social": "Cacaus Biocosméticos",
+  "nome_fantasia": "Cacaus",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 14000000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 60,
+  "empregados_atuais": 6,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 30,
+  "nome": "Calça e Dias Innovation Hub – Núcleo de Inovação em Energias Renováveis e Descarbonização",
+  "razao_social": "CALÇA E DIAS ENGENHARIA LTDA ME",
+  "nome_fantasia": "CALÇA E DIAS",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 27695000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 46,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Maracanaú",
+    "cod_ibge": "2307650",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 200,
+   "indiretos_operacao": 600
+  }
+ },
+ {
+  "id": 31,
+  "nome": "Arranjo Integrado de Produção, Purificação e Uso de Hidrogênio de Baixo Carbono para Abastecimento de Ônibus Híbridos e Indústrias em Pernambuco",
+  "razao_social": "CAPE IGARASSU INDÚSTRIA E COMÉRCIO DE PRODUTOS QUÍMICOS LTDA",
+  "nome_fantasia": "CHLORUM SOLUTION",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 408662895.05,
+  "duracao_meses": 48,
+  "retorno_meses": 95,
+  "empregados_atuais": 162,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Igarassu",
+    "cod_ibge": "2606804",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 32,
+  "nome": "Projeto H2V - Casa dos Ventos",
+  "razao_social": "Casa dos Ventos S.A.",
+  "nome_fantasia": "Casa dos Ventos",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 12150780000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 96,
+  "empregados_atuais": 500,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 1125,
+   "diretos_operacao": 114,
+   "indiretos_implantacao": 2813
+  }
+ },
+ {
+  "id": 33,
+  "nome": "Data Center Verde da ZPE de Parnaíba",
+  "razao_social": "Ceiba Desenvolvimento S.A.",
+  "nome_fantasia": "Ceiba Energy Brasil",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 3700000000.0,
+  "duracao_meses": 37,
+  "retorno_meses": 98,
+  "empregados_atuais": 8,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 341,
+   "diretos_operacao": 71,
+   "indiretos_implantacao": 2044,
+   "indiretos_operacao": 426
+  }
+ },
+ {
+  "id": 34,
+  "nome": "Transformando Fontes de Energias Renováveis em Capacidade de Processamento de Dados para o Mercado de Tecnologia Digital do Nordeste Brasileiro com Data Center Verde",
+  "razao_social": "Centrais Elétricas Brasileiras SA",
+  "nome_fantasia": "Eletrobras",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 421819824.18,
+  "duracao_meses": 60,
+  "retorno_meses": 82,
+  "empregados_atuais": 7710,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Casa Nova",
+    "cod_ibge": "2907202",
+    "cod_rgi": "290022"
+   },
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 1000,
+   "diretos_operacao": 100,
+   "indiretos_implantacao": 2000
+  }
+ },
+ {
+  "id": 35,
+  "nome": "Do Sol para a Comunidade: Projeto de Autonomia Energética Rural: Geração Distribuída e Armazenamento Fotovoltaico em Soledade-PB",
+  "razao_social": "CENTRY DISTRIBUIDORA DE TECNOLOGIA LTDA",
+  "nome_fantasia": "Grupo Centry",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 25000000.0,
+  "duracao_meses": 19,
+  "retorno_meses": 12,
+  "empregados_atuais": 95,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Soledade",
+    "cod_ibge": "2516102",
+    "cod_rgi": "250005"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 36,
+  "nome": "Sergipe Data Center Verde - O Primeiro Data Center Verde do Nordeste, concebido para operar com neutralidade climática, arquitetura modular e escalável, 100% energia renovável e soluções disruptivas de resfriamento, posicionando o Brasil como hub global em digitalização sustentável.",
+  "razao_social": "Cerrado Gestão de Ativos LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 60000000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 72,
+  "empregados_atuais": 6,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Aracaju",
+    "cod_ibge": "2800308",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 600,
+   "diretos_operacao": 50,
+   "indiretos_implantacao": 1200
+  }
+ },
+ {
+  "id": 37,
+  "nome": "CAES Brasil — planta-piloto de armazenamento estratégico de energia elétrica em larga escala, via compressão adiabática de ar em cavernas salinas, com estocagem de longa duração e prestação de serviços ao SIN.",
+  "razao_social": "CHINA ENERGY OVERSEAS INVESTIMENTO GESTAO E SERVICOS DO BRASIL LTDA",
+  "nome_fantasia": "CEEC Brasil",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 1535460000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 159,
+  "empregados_atuais": 40,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Rosário Do Catete",
+    "cod_ibge": "2806107",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 38,
+  "nome": "CORREDOR LOGÍSTICO SUSTENTÁVEL DO CEARÁ",
+  "razao_social": "COMPANHIA DE GÁS DO CEARÁ",
+  "nome_fantasia": "CEGÁS",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 49935000.0,
+  "duracao_meses": 22,
+  "retorno_meses": 120,
+  "empregados_atuais": 91,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Itapipoca",
+    "cod_ibge": "2306405",
+    "cod_rgi": "230002"
+   },
+   {
+    "uf": "CE",
+    "nome": "Sobral",
+    "cod_ibge": "2312908",
+    "cod_rgi": "230015"
+   },
+   {
+    "uf": "CE",
+    "nome": "Quixadá",
+    "cod_ibge": "2311306",
+    "cod_rgi": "230006"
+   },
+   {
+    "uf": "CE",
+    "nome": "Russas",
+    "cod_ibge": "2311801",
+    "cod_rgi": "230007"
+   },
+   {
+    "uf": "CE",
+    "nome": "Jaguaribe",
+    "cod_ibge": "2306900",
+    "cod_rgi": "230007"
+   },
+   {
+    "uf": "CE",
+    "nome": "Iguatu",
+    "cod_ibge": "2305506",
+    "cod_rgi": "230009"
+   },
+   {
+    "uf": "CE",
+    "nome": "Juazeiro Do Norte",
+    "cod_ibge": "2307304",
+    "cod_rgi": "230011"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 39,
+  "nome": "Noronha Verde",
+  "razao_social": "Companhia Energética de Pernambuco",
+  "nome_fantasia": "CELPE",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 333929912.76,
+  "duracao_meses": 30,
+  "retorno_meses": 96,
+  "empregados_atuais": 42138,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Fernando De Noronha",
+    "cod_ibge": "2605459",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 250
+  }
+ },
+ {
+  "id": 40,
+  "nome": "Eco Fusion – Projeto-vitrine de descarbonização industrial e hidrogênio: substituição de petcoke por syngas rico em H2 a partir de resíduos e biomassa na planta da Apodi em Quixeré (CE)",
+  "razao_social": "COMPANHIA INDUSTRIAL DE CIMENTO APODI",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 376505400.0,
+  "duracao_meses": 24,
+  "retorno_meses": 172,
+  "empregados_atuais": 576,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Quixeré",
+    "cod_ibge": "2311504",
+    "cod_rgi": "230007"
+   },
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 30
+  }
+ },
+ {
+  "id": 41,
+  "nome": "Plano de Negócios da Compesa para Descarbonização do Saneamento",
+  "razao_social": "COMPANHIA PERNAMBUCANA DE SANEAMENTO",
+  "nome_fantasia": "COMPESA",
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 272440000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 24,
+  "empregados_atuais": 2500,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Cabo De Santo Agostinho",
+    "cod_ibge": "2602902",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Jaboatão Dos Guararapes",
+    "cod_ibge": "2607901",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Igarassu",
+    "cod_ibge": "2606804",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Gravatá",
+    "cod_ibge": "2606408",
+    "cod_rgi": "260009"
+   },
+   {
+    "uf": "PE",
+    "nome": "Caruaru",
+    "cod_ibge": "2604106",
+    "cod_rgi": "260009"
+   },
+   {
+    "uf": "PE",
+    "nome": "Arcoverde",
+    "cod_ibge": "2601201",
+    "cod_rgi": "260011"
+   },
+   {
+    "uf": "PE",
+    "nome": "Salgueiro",
+    "cod_ibge": "2612208",
+    "cod_rgi": "260017"
+   },
+   {
+    "uf": "PE",
+    "nome": "Serra Talhada",
+    "cod_ibge": "2613909",
+    "cod_rgi": "260013"
+   },
+   {
+    "uf": "PE",
+    "nome": "Ouricuri",
+    "cod_ibge": "2609907",
+    "cod_rgi": "260016"
+   },
+   {
+    "uf": "PE",
+    "nome": "Petrolina",
+    "cod_ibge": "2611101",
+    "cod_rgi": "260015"
+   }
+  ],
+  "empregos": {
+   "total_implantacao": 1350,
+   "total_operacao": 595
+  }
+ },
+ {
+  "id": 42,
+  "nome": "Data Center Sustentável Modular para Inteligência Artificial no litoral de Pernambuco Utilizando Água Marinha para Resfriamento",
+  "razao_social": "CONEPAR S/A",
+  "nome_fantasia": "CONEPAR",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 130000000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 48,
+  "empregados_atuais": 9,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Cabo De Santo Agostinho",
+    "cod_ibge": "2602902",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 50
+  }
+ },
+ {
+  "id": 43,
+  "nome": "HidroEnergia 4.0: Rosca de Arquimedes e Baterias",
+  "razao_social": "CONSTRUTORA HUNTER LTDA",
+  "nome_fantasia": "HUNTER",
+  "eixos": [
+   "Energias renováveis",
+   "Automotivo"
+  ],
+  "orcamento": 39500000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 30,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Jacobina",
+    "cod_ibge": "2917508",
+    "cod_rgi": "290030"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 80,
+   "indiretos_sem_fase": 200
+  }
+ },
+ {
+  "id": 44,
+  "nome": "Planta Piloto Autônoma de Amônia Verde – Morada Nova",
+  "razao_social": "CONSTRUTORA QUEBEC S/A",
+  "nome_fantasia": "Construtora Quebec",
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 664300000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 120,
+  "empregados_atuais": 638,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Morada Nova",
+    "cod_ibge": "2308708",
+    "cod_rgi": "230007"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 800,
+   "diretos_operacao": 80
+  }
+ },
+ {
+  "id": 45,
+  "nome": "Saúde limpa, sustentável e inclusiva",
+  "razao_social": "COODERG/RN - COOPERATIVA DE DESENVOLVIMENTO RURAL E ARTESANAL DE GUAMARE/RN",
+  "nome_fantasia": "COODERG",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 11520000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 36,
+  "empregados_atuais": 6,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Guamaré",
+    "cod_ibge": "2404507",
+    "cod_rgi": "240011"
+   },
+   {
+    "uf": "BA",
+    "nome": "Umburanas",
+    "cod_ibge": "2932457",
+    "cod_rgi": "290030"
+   },
+   {
+    "uf": "BA",
+    "nome": "Uauá",
+    "cod_ibge": "2932002",
+    "cod_rgi": "290022"
+   },
+   {
+    "uf": "SE",
+    "nome": "Indiaroba",
+    "cod_ibge": "2802809",
+    "cod_rgi": "280002"
+   },
+   {
+    "uf": "AL",
+    "nome": "Piaçabuçu",
+    "cod_ibge": "2706802",
+    "cod_rgi": "270003"
+   },
+   {
+    "uf": "RN",
+    "nome": "Jandaíra",
+    "cod_ibge": "2405108",
+    "cod_rgi": "240005"
+   },
+   {
+    "uf": "SE",
+    "nome": "Simão Dias",
+    "cod_ibge": "2807105",
+    "cod_rgi": "280005"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 46,
+  "nome": "BIOÁGUA NORDESTE – Energias Renováveis com MacrófitaS, Fitorremediação, Bioeconomia na Barragem da Bananeira (Arapiraca-AL)",
+  "razao_social": "Cooperativa Agro Pecuaria e Industrial de Arapiraca LTDA",
+  "nome_fantasia": "CAPIAL",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 30184000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 10,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Arapiraca",
+    "cod_ibge": "2700300",
+    "cod_rgi": "270007"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 25,
+   "diretos_operacao": 17
+  }
+ },
+ {
+  "id": 47,
+  "nome": "Plano Estratégico de Investimentos Sustentáveis da Cooperativa Pindorama",
+  "razao_social": "COOPERATIVA DE COLONIZACAO AGROPECUARIA E INDUSTRIAL PINDORAMA LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 107800000.0,
+  "duracao_meses": 52,
+  "retorno_meses": 96,
+  "empregados_atuais": 2233,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Coruripe",
+    "cod_ibge": "2702306",
+    "cod_rgi": "270003"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 48,
+  "nome": "BioFarma Caatinga - Inovação em Fitoterápicos Sustentáveis",
+  "razao_social": "Cooperativa de Produção da Região do Piemonte da Diamantina",
+  "nome_fantasia": "COOPES",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 100590220.04,
+  "duracao_meses": 60,
+  "retorno_meses": 72,
+  "empregados_atuais": 13,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Capim Grosso",
+    "cod_ibge": "2906873",
+    "cod_rgi": "290030"
+   },
+   {
+    "uf": "BA",
+    "nome": "Simões Filho",
+    "cod_ibge": "2930709",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 50,
+   "indiretos_sem_fase": 200
+  }
+ },
+ {
+  "id": 49,
+  "nome": "CONSORCIO COOPERA NORDESTE -  FORNECIMENTO DE MATERIA PRIMA APÍCOLA E MELIPONICOLA À EMPRESA DE PRODUÇÃO DE FARMACOS E FITOTERAPICOS",
+  "razao_social": "COOPERATIVA DE PRODUÇÃO, COMERCIALIZAÇÃO E PRESTACAO DE SERVICOS DOS AGRICULTORES FAMILIARES DE INDIAROBA E REGIAO LTDA",
+  "nome_fantasia": "COOPERAFIR",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 41983090.0,
+  "duracao_meses": 48,
+  "retorno_meses": 50,
+  "empregados_atuais": 350,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "São Cristóvão",
+    "cod_ibge": "2806701",
+    "cod_rgi": "280001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Jeremoabo",
+    "cod_ibge": "2918100",
+    "cod_rgi": "290028"
+   },
+   {
+    "uf": "BA",
+    "nome": "Tucano",
+    "cod_ibge": "2931905",
+    "cod_rgi": "290025"
+   },
+   {
+    "uf": "BA",
+    "nome": "Ribeira Do Pombal",
+    "cod_ibge": "2926608",
+    "cod_rgi": "290025"
+   },
+   {
+    "uf": "SE",
+    "nome": "Indiaroba",
+    "cod_ibge": "2802809",
+    "cod_rgi": "280002"
+   },
+   {
+    "uf": "SE",
+    "nome": "Frei Paulo",
+    "cod_ibge": "2802304",
+    "cod_rgi": "280004"
+   },
+   {
+    "uf": "SE",
+    "nome": "Nossa Senhora Da Glória",
+    "cod_ibge": "2804508",
+    "cod_rgi": "280006"
+   },
+   {
+    "uf": "SE",
+    "nome": "Aracaju",
+    "cod_ibge": "2800308",
+    "cod_rgi": "280001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Heliópolis",
+    "cod_ibge": "2911857",
+    "cod_rgi": "290027"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 35,
+   "indiretos_sem_fase": 1500
+  }
+ },
+ {
+  "id": 50,
+  "nome": "Estufa Sustentável 5.0",
+  "razao_social": "DANCO COMÉRCIO DE INDÚSTRIA DE FUMOS LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 11529000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 84,
+  "empregados_atuais": 832,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Governador Mangabeira",
+    "cod_ibge": "2911600",
+    "cod_rgi": "290004"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 51,
+  "nome": "Datamétrica Herbal",
+  "razao_social": "Datamétrica Teleatendimento S/A",
+  "nome_fantasia": "Datamétrica",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 129059742.32,
+  "duracao_meses": 60,
+  "retorno_meses": 180,
+  "empregados_atuais": 4716,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 44
+  }
+ },
+ {
+  "id": 52,
+  "nome": "Sistema de Conectividade Veicular por SDR: Industrialização de Tecnologia Nacional no Nordeste para Mobilidade Segura e Inteligente.",
+  "razao_social": "Daten Tecnologia LTDA",
+  "nome_fantasia": "Daten Tecnologia",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 13000000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 60,
+  "empregados_atuais": 350,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Ilhéus",
+    "cod_ibge": "2913606",
+    "cod_rgi": "290007"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 20,
+   "indiretos_sem_fase": 40
+  }
+ },
+ {
+  "id": 53,
+  "nome": "Atlas Inteligente Nordeste para Prospecção de Projetos – Hidrogênio Verde e Sistemas de Armazenamento via BESS",
+  "razao_social": "DATLAZ TECNOLOGIA INTEGRADA ASSESSORIA E NEGOCIOS LTDA",
+  "nome_fantasia": "DATLAZ",
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 15559750.0,
+  "duracao_meses": 24,
+  "retorno_meses": 48,
+  "empregados_atuais": 12,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   },
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "PI",
+    "nome": "Teresina",
+    "cod_ibge": "2211001",
+    "cod_rgi": "220001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   },
+   {
+    "uf": "SE",
+    "nome": "Aracaju",
+    "cod_ibge": "2800308",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 54,
+  "nome": "Plano de Negócio para Implantação de um Data Center Verde e Sustentável no Rio Grande do Norte",
+  "razao_social": "Dcn Solucoes em Tecnologia Ltda",
+  "nome_fantasia": "Hybrid Datacenter",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 15000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 72,
+  "empregados_atuais": 9,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 35,
+   "indiretos_sem_fase": 70
+  }
+ },
+ {
+  "id": 55,
+  "nome": "Expansão do Data Center Verde em João Pessoa (PB)",
+  "razao_social": "DIMENOC SOLUCOES E INFORMATICA LTDA",
+  "nome_fantasia": "HOSTDIME",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 43805000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 40,
+  "empregados_atuais": 54,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 150
+  }
+ },
+ {
+  "id": 56,
+  "nome": "Sistema modular para Produção de H2 Renovável e Nanotubos de Carbono (CNT) a partir de Biogás, com Plataforma de IA para Otimização e Conexão da Cadeia de Valor",
+  "razao_social": "DOELAB Gestora em Inovação Tecnológica",
+  "nome_fantasia": "DOELAB",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 17000000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 100,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Macaíba",
+    "cod_ibge": "2407104",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 15
+  }
+ },
+ {
+  "id": 57,
+  "nome": "RedoxSmart – Baterias de Fluxo Redox de Vanádio",
+  "razao_social": "E E SOLAR-CE COMERCIO E SERVICOS EM ENERGIAS RENOVAVEIS LTDA",
+  "nome_fantasia": "E E SOLAR-CE",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 10011388.75,
+  "duracao_meses": 48,
+  "retorno_meses": 33,
+  "empregados_atuais": 9,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 20,
+   "indiretos_sem_fase": 90
+  }
+ },
+ {
+  "id": 58,
+  "nome": "“Máquinas Agrícolas Sustentáveis: Kit Biogás Integrado a Biodigestor 4.0 para Autonomia Energética no Campo”",
+  "razao_social": "ECAM- ENGENHARIA, CALDEIRAS E MÁQUINAS LTDA",
+  "nome_fantasia": "ECAM",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 15000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 59,
+  "nome": "Bioeconomia com foco em produção de fármacos: Desenvolver uma cadeia tecnológica para o cultivo, extração do óleo essencial, isolamento e caracterização de compostos bioativos provenientes de Dizygostemon riparius (melosa), com potencial anti-inflamatório e repelente, visando aplicações na indústria",
+  "razao_social": "ECOBARA CONSTRUÇÕES E EMPREENDIMENTOS",
+  "nome_fantasia": "ECOBARA",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 20000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 24,
+  "empregados_atuais": 12,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Paço Do Lumiar",
+    "cod_ibge": "2107506",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 60,
+  "nome": "Projeto de turbina eólica offshore flutuante inovadora, de patente brasileira, em conexão direta com uma unidade de armazenamento e estabilização de energia e uma planta de produção e armazenamento de hidrogênio verde H2V e amônia verde NH3V",
+  "razao_social": "EMBREVEL - EMPRESA PRASILEIRA DE ENERGIA RENOVALVEL",
+  "nome_fantasia": "EMBREVEL",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 25700000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 120,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Paulista",
+    "cod_ibge": "2610707",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 61,
+  "nome": "Infraestrutura Sustentável e Resiliente para o Datacenter Verde da Prefeitura do Recife",
+  "razao_social": "Emprel Empresa Municipal de Informática",
+  "nome_fantasia": "Emprel",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 20900000.0,
+  "duracao_meses": 12,
+  "retorno_meses": 36,
+  "empregados_atuais": 330,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 5
+  }
+ },
+ {
+  "id": 62,
+  "nome": "SBH - Super Bateria de Hidrogênio em Cavernas de Sal – Armazenamento sazonal de energia em larga escala para integração de renováveis, aumento da confiabilidade do SIN e redução de ineficiências sistêmicas.",
+  "razao_social": "EMPRESA BRASILEIRA DE SERVICOS E PERFURACÃO LTDA",
+  "nome_fantasia": "EBS PERFURACOES",
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 1336599994.0,
+  "duracao_meses": 72,
+  "retorno_meses": 140,
+  "empregados_atuais": 400,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Mossoró",
+    "cod_ibge": "2408003",
+    "cod_rgi": "240009"
+   },
+   {
+    "uf": "SE",
+    "nome": "Rosário Do Catete",
+    "cod_ibge": "2806107",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 2350,
+   "diretos_operacao": 170,
+   "indiretos_implantacao": 2400,
+   "indiretos_operacao": 300
+  }
+ },
+ {
+  "id": 63,
+  "nome": "Plataforma Integrada de Geração Hidrocinética e Armazenamento de Energia para Sustentabilidade Energética Portuária.",
+  "razao_social": "Empresa Maranhense de Administração Portuária",
+  "nome_fantasia": "EMAP",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 20894404.0,
+  "duracao_meses": 48,
+  "retorno_meses": 88,
+  "empregados_atuais": 264,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 64,
+  "nome": "Plataforma Inteligente para Gestão de Recursos Energéticos e Processos Industriais para produção de Hidrogênio Verde e seus derivados",
+  "razao_social": "ENERGO ENGENHARIA E CONSULTORIA EM ENERGIAS LTDA",
+  "nome_fantasia": "ENERGO ENGENHARIA",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 17813955.62,
+  "duracao_meses": 18,
+  "retorno_meses": 91,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 20,
+   "diretos_operacao": 10,
+   "indiretos_sem_fase": 15
+  }
+ },
+ {
+  "id": 65,
+  "nome": "PROJETO CEARÁ BIOJET",
+  "razao_social": "ENERGYPRO COMERCIO DE ENERGIAS RENOVAVEIS LTDA",
+  "nome_fantasia": "ENERGYPRO RENOVAVEIS",
+  "eixos": [
+   "Energias renováveis",
+   "Data center verde",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 52080880.0,
+  "duracao_meses": 24,
+  "retorno_meses": 30,
+  "empregados_atuais": 47,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Acaraú",
+    "cod_ibge": "2300200",
+    "cod_rgi": "230017"
+   }
+  ],
+  "empregos": {
+   "total_implantacao": 4000,
+   "total_operacao": 1000
+  }
+ },
+ {
+  "id": 66,
+  "nome": "1ª Indústria Farmacêutica Brasileira de Fórmulas para Nutrição Parenteral: Cooperação Enterall (SP) & Farmace (CE) em Bioeconomia e Saúde com tecnologia voltada para produção de fórmulas destinadas à Terapia Nutricional Parenteral de pacientes críticos, com impacto nacional e potencial global",
+  "razao_social": "ENTERALL HEALTHCARE LTDA",
+  "nome_fantasia": "ENTERALL",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 91416680.47,
+  "duracao_meses": 36,
+  "retorno_meses": 48,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Barbalha",
+    "cod_ibge": "2301901",
+    "cod_rgi": "230011"
+   }
+  ],
+  "empregos": {
+   "indiretos_implantacao": 200,
+   "diretos_sem_fase": 120
+  }
+ },
+ {
+  "id": 67,
+  "nome": "Hub Integrado de Serviços para Produção de Bio-hidrogênio e Armazenamento de Energia para a Descarbonização Industrial em Pilar - Alagoas.",
+  "razao_social": "Erdmann Ambiental Ltda",
+  "nome_fantasia": "Prisco Ambiental",
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 29000000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 60,
+  "empregados_atuais": 19,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Pilar",
+    "cod_ibge": "2706901",
+    "cod_rgi": "270001"
+   },
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 68,
+  "nome": "Hub Agroenergético e Hídrico Sustentável — Oeste da Bahia",
+  "razao_social": "Estrondo Atacadista de Grãos LTDA",
+  "nome_fantasia": "Estrondo Seeds",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 60000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 100,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Luís Eduardo Magalhães",
+    "cod_ibge": "2919553",
+    "cod_rgi": "290018"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 120,
+   "indiretos_sem_fase": 350
+  }
+ },
+ {
+  "id": 69,
+  "nome": "ETHAONE- Desenvolvimento, Testes e Validação em Campo de Máquina Agrícola Autônoma Movida a Álcool para Controle de Pragas via Emissão de Raio Laser e Construção de Unidade Fabril",
+  "razao_social": "FALCÃO AGRICULTURA DE PRECISÃO LTDA",
+  "nome_fantasia": "Yathe Agtech",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 39177000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 80,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 35,
+   "indiretos_sem_fase": 110
+  }
+ },
+ {
+  "id": 70,
+  "nome": "PRODUÇÃO DE FÁRMACOS HEMOSTÁTICOS INOVADORES À BASE DE BIOECONOMIA NO NORDESTE BRASILEIRO",
+  "razao_social": "FASES RIO COMÉRCIO DE PRODUTOS LABORATORIAIS LTDA-ME",
+  "nome_fantasia": "FASES RIO",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 49426000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 48,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Campina Grande",
+    "cod_ibge": "2504009",
+    "cod_rgi": "250005"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 180,
+   "indiretos_sem_fase": 450
+  }
+ },
+ {
+  "id": 71,
+  "nome": "DATA CENTER FENIX AQUIRAZ",
+  "razao_social": "FENIX AQUIRAZ DATA CENTER LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 4572230240.65,
+  "duracao_meses": 48,
+  "retorno_meses": 81,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Aquiraz",
+    "cod_ibge": "2301000",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 300,
+   "total_implantacao": 3000
+  }
+ },
+ {
+  "id": 72,
+  "nome": "DATA CENTER FENIX PRAIA DO FUTURO",
+  "razao_social": "FENIX PRAIA DO FUTURO DATA CENTER LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 2280646806.64,
+  "duracao_meses": 48,
+  "retorno_meses": 72,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 60,
+   "total_implantacao": 600
+  }
+ },
+ {
+  "id": 73,
+  "nome": "Desenvolvimento de Rota Tecnológica para Produção de Sílica de Alta Pureza (High Purity Silica) para Armazenamento de Energia e Aplicações em Semicondutores",
+  "razao_social": "Fides Investimentos em Participações Societárias Ltda",
+  "nome_fantasia": "FIP",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 23449062.0,
+  "duracao_meses": 36,
+  "retorno_meses": 52,
+  "empregados_atuais": 60,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Itapetinga",
+    "cod_ibge": "2916401",
+    "cod_rgi": "290015"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 100,
+   "indiretos_sem_fase": 500
+  }
+ },
+ {
+  "id": 74,
+  "nome": "Biofábrica do Sisal: Aproveitamento integral do resíduo do sisal com destaque para a produção de bioativos farmacológicos e sustentáveis promovendo economia circular e impacto socioeconômico no Nordeste.",
+  "razao_social": "Fitous Tecnologia em Fitorodutos LTDA",
+  "nome_fantasia": "Fitous",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 46892936.7,
+  "duracao_meses": 60,
+  "retorno_meses": 60,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Valente",
+    "cod_ibge": "2933000",
+    "cod_rgi": "290032"
+   }
+  ],
+  "empregos": {
+   "indiretos_sem_fase": 2000
+  }
+ },
+ {
+  "id": 75,
+  "nome": "BattCycle Guardian - Do ônibus à rede",
+  "razao_social": "FLORA OLIVEIRA BELAS SANTOS LTDA",
+  "nome_fantasia": "SSA SMART BATTERY",
+  "eixos": [
+   "Energias renováveis",
+   "Automotivo"
+  ],
+  "orcamento": 12000000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 24,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "indiretos_implantacao": 20,
+   "indiretos_operacao": 15,
+   "diretos_sem_fase": 8
+  }
+ },
+ {
+  "id": 76,
+  "nome": "Produção inovadora de energia renovável - destinação de resíduos sólidos",
+  "razao_social": "Floriano Geradora de Energia Renovável LTDA",
+  "nome_fantasia": "Floriano",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 222000000.0,
+  "duracao_meses": 23,
+  "retorno_meses": 96,
+  "empregados_atuais": 220,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 45,
+   "indiretos_operacao": 100
+  }
+ },
+ {
+  "id": 77,
+  "nome": "Desenvolvimento de Tecnologias Automotivas Inovadoras e Sustentáveis no Nordeste: Plug-in Híbrido, Materiais Avançados e Conectividade Veicular",
+  "razao_social": "FORD MOTOR COMPANY BRASIL LTDA",
+  "nome_fantasia": "FORD",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 798780000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 12,
+  "empregados_atuais": 1525,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 78,
+  "nome": "Projeto CANNABIS - FMKN – 2025",
+  "razao_social": "FUNCIONAL MIKRON INDUSTRIA, COMERCIO E SERVICOS DE PRODUTOS ALIMENTICIOS LTDA.",
+  "nome_fantasia": "FUNCIONAL MIKRON",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 54113718.05,
+  "duracao_meses": 30,
+  "retorno_meses": 60,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Mossoró",
+    "cod_ibge": "2408003",
+    "cod_rgi": "240009"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 80,
+   "indiretos_operacao": 240
+  }
+ },
+ {
+  "id": 79,
+  "nome": "Green Energy Park Sergipe – Primeiro hub de Hidrogênio Verde Líquido (LH₂) da América Latina, único no Nordeste com Portaria de Grid do MME validada pelo ONS para 1,2 GW, e reconhecido como Global Gateway Flagship da União Europeia, consolidando Sergipe como liderança da transição energética.",
+  "razao_social": "GEP Sergipe Ltda",
+  "nome_fantasia": "GEP Sergipe",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 10109130000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 84,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Aracaju",
+    "cod_ibge": "2800308",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 10000
+  }
+ },
+ {
+  "id": 80,
+  "nome": "Projeto Gerais Combustíveis Sustentáveis: Agrofloresta de Macaúba para Restauração de Pastagens Degradadas, Produção de SAF, Diesel Renovável e Metanol Verde",
+  "razao_social": "GERAIS GESTAO DE ENERGIAS RENOVAVEIS LTDA",
+  "nome_fantasia": "GERAIS ENERGY",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 38641509.08,
+  "duracao_meses": 24,
+  "retorno_meses": 60,
+  "empregados_atuais": 8,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Riachão Das Neves",
+    "cod_ibge": "2926202",
+    "cod_rgi": "290018"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 300
+  }
+ },
+ {
+  "id": 81,
+  "nome": "Armazenamento BTM e Microgrids Inteligentes: Transição Energética com Autonomia, Economia e Sustentabilidade",
+  "razao_social": "GET Comercializadora de Energia S.A.",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 110579000.0,
+  "duracao_meses": 12,
+  "retorno_meses": 25,
+  "empregados_atuais": 60,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Pacajus",
+    "cod_ibge": "2309607",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Forquilha",
+    "cod_ibge": "2304350",
+    "cod_rgi": "230015"
+   },
+   {
+    "uf": "CE",
+    "nome": "Maracanaú",
+    "cod_ibge": "2307650",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Aquiraz",
+    "cod_ibge": "2301000",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Caucaia",
+    "cod_ibge": "2303709",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Simões Filho",
+    "cod_ibge": "2930709",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Santo Antônio De Jesus",
+    "cod_ibge": "2928703",
+    "cod_rgi": "290003"
+   },
+   {
+    "uf": "AL",
+    "nome": "Barra De São Miguel",
+    "cod_ibge": "2700607",
+    "cod_rgi": "270001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Paraipaba",
+    "cod_ibge": "2310258",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Paulo Afonso",
+    "cod_ibge": "2924009",
+    "cod_rgi": "290024"
+   },
+   {
+    "uf": "BA",
+    "nome": "Ituberá",
+    "cod_ibge": "2917300",
+    "cod_rgi": "290005"
+   },
+   {
+    "uf": "CE",
+    "nome": "Cascavel",
+    "cod_ibge": "2303501",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Horizonte",
+    "cod_ibge": "2305233",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Beberibe",
+    "cod_ibge": "2302206",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Pendências",
+    "cod_ibge": "2409902",
+    "cod_rgi": "240011"
+   },
+   {
+    "uf": "PI",
+    "nome": "Teresina",
+    "cod_ibge": "2211001",
+    "cod_rgi": "220001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Feira De Santana",
+    "cod_ibge": "2910800",
+    "cod_rgi": "290029"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 84,
+   "indiretos_implantacao": 168
+  }
+ },
+ {
+  "id": 82,
+  "nome": "Resfriamento 4.0 - Novos Materiais e Novos Processos para o Aproveitamento de Energia",
+  "razao_social": "Get Innovative Solutions LTDA",
+  "nome_fantasia": "GET",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 28000000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 60,
+  "empregados_atuais": 2,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Aracaju",
+    "cod_ibge": "2800308",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 100,
+   "indiretos_sem_fase": 200
+  }
+ },
+ {
+  "id": 83,
+  "nome": "Plano de Negócio para Desenvolvimento de Embarcação Pesqueira com Tecnologias Sustentáveis e Inovações em Eficiência Energética",
+  "razao_social": "Gilvan de P. Silva Ltda",
+  "nome_fantasia": "G Pesca",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 13290000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 600,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 84,
+  "nome": "Desenvolvimento de sistema de armazenamento de energia renovável inteligente para o aumento da segurança do abastecimento de energia elétrica",
+  "razao_social": "GLOBAL DRONES LTDA",
+  "nome_fantasia": "GD",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 19400000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 100,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Barra Dos Coqueiros",
+    "cod_ibge": "2800605",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 85,
+  "nome": "InovaEduca Nordeste – Ecossistema Digital Sustentável para Inovação Educacional",
+  "razao_social": "GLOBAL SOLUÇÕES EMPRESARIAIS LTDA",
+  "nome_fantasia": "GLOBAL EDUCACIONAL",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 14860000.0,
+  "duracao_meses": 10,
+  "retorno_meses": 32,
+  "empregados_atuais": 58,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 50,
+   "diretos_operacao": 70,
+   "indiretos_sem_fase": 300
+  }
+ },
+ {
+  "id": 86,
+  "nome": "Desenvolvimento de um Data Center Verde utilizando rejeitos de mineração e óleo de coco babaçu como solução para refrigeração e eficiência energética.",
+  "razao_social": "GLOBALTEC TECNOLOGIAS EDUCACIONAIS LTDA",
+  "nome_fantasia": "Globaltec Educaciona",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 136655500.0,
+  "duracao_meses": 48,
+  "retorno_meses": 48,
+  "empregados_atuais": 45,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 500,
+   "diretos_operacao": 700,
+   "indiretos_implantacao": 1500,
+   "indiretos_operacao": 2500
+  }
+ },
+ {
+  "id": 87,
+  "nome": "Complexo Integrado de Hidrogênio Verde e Metanol Verde no Porto de Aratu (BA)",
+  "razao_social": "GOVERDE E METANOL PORTO ARATU LTDA",
+  "nome_fantasia": "GOVERDE E-METANOL BA",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 2001000000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 108,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Candeias",
+    "cod_ibge": "2906501",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 250,
+   "diretos_operacao": 50,
+   "indiretos_operacao": 300
+  }
+ },
+ {
+  "id": 88,
+  "nome": "Complexo Integrado de Hidrogênio Verde e Metanol Verde no Porto de Suape (PE)",
+  "razao_social": "GOVERDE E METANOL SUAPE 1 LTDA",
+  "nome_fantasia": "GOVERDE E-METANOL PE",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 2001000000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 108,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Cabo De Santo Agostinho",
+    "cod_ibge": "2602902",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 250,
+   "diretos_operacao": 50,
+   "indiretos_operacao": 300
+  }
+ },
+ {
+  "id": 89,
+  "nome": "Planta-Piloto de Biodigestão Anaeróbica Integrada para Produção, Armazenamento e  Uso de Biogás e Biofertilizantes no Semiárido Nordestino",
+  "razao_social": "GRANJA MORIZ LTDA",
+  "nome_fantasia": "GRUPO MORIZ",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 13200000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 31,
+  "empregados_atuais": 230,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Valença Do Piauí",
+    "cod_ibge": "2211308",
+    "cod_rgi": "220004"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 40,
+   "diretos_operacao": 20,
+   "indiretos_implantacao": 100
+  }
+ },
+ {
+  "id": 90,
+  "nome": "Projeto GEP Maranhão, Hub de Hidrogênio e HBI verdes na ZPE Bacabeira para 1,1 GW eletrólise e 2,5 Mtpa HBI, Global Gateway Flagship, alinhado à NIB, impulsionando a descarbonização da siderurgia europeia e o desenvolvimento da Amazônia Legal.",
+  "razao_social": "GREEN ENERGY PARK MARANHÃO LTDA",
+  "nome_fantasia": "GEP MARANHAO",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 15600784015.22,
+  "duracao_meses": 36,
+  "retorno_meses": 96,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 12000
+  }
+ },
+ {
+  "id": 91,
+  "nome": "Verticalização e Inovação na Cadeia da Própolis: da Produção em Alagoas à Padronização em São Paulo",
+  "razao_social": "Green Eucalypt propolis Itda",
+  "nome_fantasia": "APISBRASIL",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 21544960.0,
+  "duracao_meses": 48,
+  "retorno_meses": 48,
+  "empregados_atuais": 32,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Maragogi",
+    "cod_ibge": "2704500",
+    "cod_rgi": "270002"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 100
+  }
+ },
+ {
+  "id": 92,
+  "nome": "INDUSTRIA DE PURIFICAÇAO DE SILICA DE ALTAPUREZA PARA PRODUÇÃO DE BATERIAS E PAINEIS FOTOVOLTAICO E ELETRONICOS",
+  "razao_social": "GREEN TECHNOLOGY LTDA",
+  "nome_fantasia": "GREEN TECHNOLOGY",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 61000000.0,
+  "duracao_meses": 12,
+  "retorno_meses": 12,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Jaguarari",
+    "cod_ibge": "2917706",
+    "cod_rgi": "290023"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 90,
+   "indiretos_operacao": 135
+  }
+ },
+ {
+  "id": 93,
+  "nome": "Transformando Energia em Alimento: Usina de Amônia Verde e Fertilizantes Sustentáveis",
+  "razao_social": "Green World Energy Hydrogen LTDA",
+  "nome_fantasia": "Consórcio GWE/MY/I9",
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 78779340.0,
+  "duracao_meses": 48,
+  "retorno_meses": 36,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Conde",
+    "cod_ibge": "2504603",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 94,
+  "nome": "Armazenamento de Energia Renovável Inteligente com Sistema BESS 6 MWh para Autoconsumo Solar e Operação Zero-Export",
+  "razao_social": "GRENDENE S A",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 52229537.09,
+  "duracao_meses": 36,
+  "retorno_meses": 72,
+  "empregados_atuais": 18000,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Crato",
+    "cod_ibge": "2304202",
+    "cod_rgi": "230011"
+   },
+   {
+    "uf": "CE",
+    "nome": "Sobral",
+    "cod_ibge": "2312908",
+    "cod_rgi": "230015"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 100
+  }
+ },
+ {
+  "id": 95,
+  "nome": "Projeto H2V Alagoas: Implantação de Planta de Produção de Hidrogênio Verde para a Descarbonização da Unidade Industrial da Braskem em Marechal Deodoro (AL)",
+  "razao_social": "GRUNE ENERGIE DE ALAGOAS S/A",
+  "nome_fantasia": null,
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 21105003.85,
+  "duracao_meses": 14,
+  "retorno_meses": 75,
+  "empregados_atuais": 102,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Marechal Deodoro",
+    "cod_ibge": "2704708",
+    "cod_rgi": "270001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 35,
+   "indiretos_operacao": 1
+  }
+ },
+ {
+  "id": 96,
+  "nome": "solicitação de Capital de Giro - ampliar a capacidade de produtiva diante do aumento da demanda",
+  "razao_social": "Grupo Sonho de Nenê Confecções Infantil Ltda",
+  "nome_fantasia": "SONHO DE NENE",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 10000000.0,
+  "duracao_meses": 72,
+  "retorno_meses": 60,
+  "empregados_atuais": 200,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Caruaru",
+    "cod_ibge": "2604106",
+    "cod_rgi": "260009"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 97,
+  "nome": "IMPLATAÇÃO FABRICA DE ARLA 32",
+  "razao_social": "GS SOLUCOES AUTOMOTIVA LTDA",
+  "nome_fantasia": "GS AUTO PEÇAS",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 10700000.0,
+  "duracao_meses": 12,
+  "retorno_meses": 60,
+  "empregados_atuais": 16,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Tianguá",
+    "cod_ibge": "2313401",
+    "cod_rgi": "230016"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 30,
+   "diretos_operacao": 15,
+   "indiretos_sem_fase": 50
+  }
+ },
+ {
+  "id": 98,
+  "nome": "Implantação de pólos industriais descentralizados de hidrogênio verde no Nordeste para reindustrialização, geração de empregos qualificados e descarbonização regional",
+  "razao_social": "Guofuhee Brasil LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 1765926499.86,
+  "duracao_meses": 60,
+  "retorno_meses": 72,
+  "empregados_atuais": 24,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   },
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   },
+   {
+    "uf": "SE",
+    "nome": "Santo Amaro Das Brotas",
+    "cod_ibge": "2806602",
+    "cod_rgi": "280001"
+   },
+   {
+    "uf": "MA",
+    "nome": "Balsas",
+    "cod_ibge": "2101400",
+    "cod_rgi": "210022"
+   },
+   {
+    "uf": "AL",
+    "nome": "São Miguel Dos Campos",
+    "cod_ibge": "2708600",
+    "cod_rgi": "270004"
+   },
+   {
+    "uf": "PE",
+    "nome": "Ipojuca",
+    "cod_ibge": "2607208",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "PB",
+    "nome": "Campina Grande",
+    "cod_ibge": "2504009",
+    "cod_rgi": "250005"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 2500,
+   "indiretos_sem_fase": 7500
+  }
+ },
+ {
+  "id": 99,
+  "nome": "H2X COMERCIO E SERVIÇOS DE PRODUÇÃO DE COMBUSTÍVEL SUSTENTÁVEL",
+  "razao_social": "H2X COMÉRCIO E SERVIÇOS DE PRODUÇÃO DE COMBUSTÍVEL SUSTENTÁVEL S.A.",
+  "nome_fantasia": "H2X",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 2264138900.0,
+  "duracao_meses": 24,
+  "retorno_meses": 69,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Bacabeira",
+    "cod_ibge": "2101251",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 500,
+   "diretos_operacao": 100
+  }
+ },
+ {
+  "id": 100,
+  "nome": "Centro de Bioeconomia Farmacêutica do Nordeste (BioFarNE) - Desenvolvimento sustentável de biofármacos com biodiversidade da Caatinga usando IA e supercomputação",
+  "razao_social": "Hi Technologies Ltda.",
+  "nome_fantasia": "Hilab",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 131700000.0,
+  "duracao_meses": 72,
+  "retorno_meses": 72,
+  "empregados_atuais": 100,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 120,
+   "indiretos_sem_fase": 250
+  }
+ },
+ {
+  "id": 101,
+  "nome": "Aurora Nordeste – Data Center Verde: descentralização da infraestrutura nacional de dados, com interiorização de data centers no Nordeste, uso de energia limpa e criação de infraestrutura local para impulsionar negócios de tecnologia e inovação regional.",
+  "razao_social": "HUB LIGHTHOUSE LTDA",
+  "nome_fantasia": "HUBB SALVADOR",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 37592000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 78,
+  "empregados_atuais": 7,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Juazeiro",
+    "cod_ibge": "2918407",
+    "cod_rgi": "290022"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 200,
+   "diretos_operacao": 40,
+   "indiretos_sem_fase": 300
+  }
+ },
+ {
+  "id": 102,
+  "nome": "Hubbi Connect 4.0 – Plataforma inteligente de autodiagnóstico e manutenção preditiva veicular",
+  "razao_social": "Hubbi Tecnologia LTDA.",
+  "nome_fantasia": "Hubbi Parts",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 22000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 48,
+  "empregados_atuais": 18,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 130
+  }
+ },
+ {
+  "id": 103,
+  "nome": "DATA CENTER VERDE NORDESTE - Hub Tecnológico Sustentável de Alta Performance com Sistema de Cooling Inovador e 100% Energia Renovável para Transformação Digital do Nordeste Brasileiro em Campina Grande-PB",
+  "razao_social": "IBRTEL INDÚSTRIA E COMÉRCIO DE ESTRUTURAS METÁLICAS TELECOMUNICAÇÕES LTDA",
+  "nome_fantasia": "IBRTEL",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 265000000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 96,
+  "empregados_atuais": 12,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Campina Grande",
+    "cod_ibge": "2504009",
+    "cod_rgi": "250005"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 500,
+   "diretos_sem_fase": 200,
+   "indiretos_sem_fase": 1000
+  }
+ },
+ {
+  "id": 104,
+  "nome": "Mandacaru – Biorrefinaria de Combustíveis Sustentáveis",
+  "razao_social": "Impacto Verde Biocombustiveis S.A",
+  "nome_fantasia": null,
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 898573000.12,
+  "duracao_meses": 48,
+  "retorno_meses": 115,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Jaborandi",
+    "cod_ibge": "2917359",
+    "cod_rgi": "290019"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 1500,
+   "diretos_operacao": 200,
+   "indiretos_implantacao": 3000,
+   "indiretos_operacao": 600
+  }
+ },
+ {
+  "id": 105,
+  "nome": "Sistema Inteligente com Aprendizado para  Operação e Manutenção de Sistema de Refrigeração de Imersão Direta de Dielétrico com Mudança de Fase (IDMF) de Data Center",
+  "razao_social": "Indústria de Equipamentos Eletrônicos LTDA",
+  "nome_fantasia": "TAE - Tecnologia de",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 10923515.99,
+  "duracao_meses": 36,
+  "retorno_meses": 40,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 106,
+  "nome": "Plataforma Nordeste de Inovação em Manufatura Aditiva para a Indústria Nacional",
+  "razao_social": "INFORCATTI SOLUCOES EM MANUFATURA ADITIVA LTDA",
+  "nome_fantasia": "INFORCATTI SOLUCOES",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 18790713.6,
+  "duracao_meses": 32,
+  "retorno_meses": 64,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 10
+  }
+ },
+ {
+  "id": 107,
+  "nome": "EcoChip DATA CENTER VERDE - integração da expertise da empresa em tecnologia da informação com energias renováveis, eficiência hídrica e neutralidade carbônica, acelerando o ecossistema de inovação de Sergipe com parcerias estratégicas.",
+  "razao_social": "INFORMÁTICA EMPRESARIAL LTDA",
+  "nome_fantasia": "CHIP",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 37140000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 60,
+  "empregados_atuais": 21,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Nossa Senhora Do Socorro",
+    "cod_ibge": "2804805",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 180,
+   "indiretos_sem_fase": 420
+  }
+ },
+ {
+  "id": 108,
+  "nome": "Data Center Verde Innovatis-IFMA: Sustentabilidade e Alta Performance para Serviços em Nuvem e Inteligência Artificial",
+  "razao_social": "INNOVATIS GESTAO E CONSULTORIA LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 18000000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 60,
+  "empregados_atuais": 4,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 50,
+   "indiretos_sem_fase": 200
+  }
+ },
+ {
+  "id": 109,
+  "nome": "Implantação de um centro de P&DI em insumos vegetais nanotecnológicos sustentáveis do Semiárido Brasileiro no Parque Tecnológico Augusto Severo (PAX) em Macaíba/RN",
+  "razao_social": "Inovação e soluções em nanotecnologia Ltda",
+  "nome_fantasia": "ISnano",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 17700000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 36,
+  "empregados_atuais": 2,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 40,
+   "indiretos_sem_fase": 100
+  }
+ },
+ {
+  "id": 110,
+  "nome": "InnoLife Biotech: Impulsionando a Nova Indústria Brasil com PD&I em Sistemas Inovadores de Liberação Oral de Biofármacos no Nordeste",
+  "razao_social": "Inovação para Vida Biotecnologia Limitada",
+  "nome_fantasia": "InnoLife Biotech",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 39000000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 84,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 25
+  }
+ },
+ {
+  "id": 111,
+  "nome": "Implantação do Polo Industrial de Biotecnologia do Semiárido Paraibano para Produção de Insumos Farmacêuticos Ativos e Derivados.",
+  "razao_social": "Instituto de Desenvolvimento e Estudos Farmacêuticos Ltda",
+  "nome_fantasia": "IDEF",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 42200000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 60,
+  "empregados_atuais": 4,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Serra Branca",
+    "cod_ibge": "2515500",
+    "cod_rgi": "250008"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 360
+  }
+ },
+ {
+  "id": 112,
+  "nome": "Uso de Bioativos da Amazônia e da Caatinga",
+  "razao_social": "Kauy Biotech Inova Simples",
+  "nome_fantasia": null,
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 12000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 48,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Mossoró",
+    "cod_ibge": "2408003",
+    "cod_rgi": "240009"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 10
+  }
+ },
+ {
+  "id": 113,
+  "nome": "Expansão da Labpharma para implementação de workflow analítico completo para o controle de qualidade de produtos de Cannabis medicinal.",
+  "razao_social": "LABPHARMA CONSULTORIA ANALITICA E REGULATORIA EIRELI",
+  "nome_fantasia": "LABPHARMA",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 18000000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 24,
+  "empregados_atuais": 50,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 20,
+   "indiretos_sem_fase": 60
+  }
+ },
+ {
+  "id": 114,
+  "nome": "Herbatic – Núcleo de Pesquisa, Desenvolvimento e Produção de Biofármacos Naturais e Biotecnologia Sustentável",
+  "razao_social": "L'aromatic Industria Comercio Exportacao e Importacao e Servicos LTDA",
+  "nome_fantasia": "L'aromatic Cosmetico",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 16689744.63,
+  "duracao_meses": 36,
+  "retorno_meses": 88,
+  "empregados_atuais": 29,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 20
+  }
+ },
+ {
+  "id": 115,
+  "nome": "Integração Energética Sustentável na Indústria de Laticínios: Sistema Híbrido Solar-Biogás com Armazenamento Renovável – Projeto Ouro Bom",
+  "razao_social": "Laticinio Silveira Barros",
+  "nome_fantasia": "Laticínio Ouro Bom",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 25721061.0,
+  "duracao_meses": 36,
+  "retorno_meses": 42,
+  "empregados_atuais": 100,
+  "municipios": [
+   {
+    "uf": "SE",
+    "nome": "Nossa Senhora Da Glória",
+    "cod_ibge": "2804508",
+    "cod_rgi": "280006"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 30,
+   "indiretos_operacao": 100
+  }
+ },
+ {
+  "id": 116,
+  "nome": "Infraestrutura Industrial e de P&D para Fabricação de Maquinário Agrícola Autopropulsado com Tecnologias Assistivas e Manufatura Aditiva de Metais para o Fortalecimento da Agricultura Familiar e da Indústria Agrícola no Nordeste",
+  "razao_social": "Lima & Souto Tecnologia e Pesquisas LTDA",
+  "nome_fantasia": "WIRE",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 13800000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 4,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Campina Grande",
+    "cod_ibge": "2504009",
+    "cod_rgi": "250005"
+   },
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 120,
+   "indiretos_sem_fase": 300
+  }
+ },
+ {
+  "id": 117,
+  "nome": "LIVEFARM – Fábrica de Tratores e Implementos - Agricultura Familiar",
+  "razao_social": "Livefarm Tecnologia Agropecuária Ltda",
+  "nome_fantasia": "Livefarm",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 70000000.0,
+  "duracao_meses": 12,
+  "retorno_meses": 24,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 258
+  }
+ },
+ {
+  "id": 118,
+  "nome": "PROBIOTYC | Plataforma Brasileira de Microbiota",
+  "razao_social": "LOGOS BIOSCIENCE LTDA.",
+  "nome_fantasia": "LOGOS BIOSCIENCE",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 16219000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 20,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 45
+  }
+ },
+ {
+  "id": 119,
+  "nome": "Desenvolvimento de Mini Trator Agrícola e Soluções de Semiautomação e Eletrificação Sustentável para Agricultura Familiar e Fruticultura Irrigada no Nordeste Brasileiro",
+  "razao_social": "M & M ENGINEERING LTDA",
+  "nome_fantasia": "MASTERPIECE",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 23042435.0,
+  "duracao_meses": 72,
+  "retorno_meses": 72,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Petrolina",
+    "cod_ibge": "2611101",
+    "cod_rgi": "260015"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 60,
+   "indiretos_sem_fase": 120
+  }
+ },
+ {
+  "id": 120,
+  "nome": "Desenvolvimento e Nacionalização de Tratores Agrícolas sustentáveis com Propulsão a Biometano/Biogás, na ZPE de Parnaiba-PI, com foco no fortalecendo do Nordeste e ampliação da competitividade global.",
+  "razao_social": "MG OLIVEIRA MAQUINAS E SERVIÇOS AGRICOLAS",
+  "nome_fantasia": null,
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 27234023.13,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 60,
+   "indiretos_sem_fase": 150
+  }
+ },
+ {
+  "id": 121,
+  "nome": "Fábrica, App e Franquias para Mecanização Sustentável na Agricultura Familiar",
+  "razao_social": "MANDARINO EMPREENDIMENTOS LTDA",
+  "nome_fantasia": "Mandarino",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 15950000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 26,
+  "empregados_atuais": 8,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Bacabeira",
+    "cod_ibge": "2101251",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 25,
+   "indiretos_sem_fase": 200
+  }
+ },
+ {
+  "id": 122,
+  "nome": "Construção de planta integrada de biomateriais marinhos e anestésicos odontológicos – São Luís (MA)",
+  "razao_social": "Maquira Industria de Produtos Odontológicos S.A.",
+  "nome_fantasia": "Maquira",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 180000000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 120,
+  "empregados_atuais": 253,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 123,
+  "nome": "Expansão do Centro Técnico de PD&I da Marelli no Brasil com Foco em Suspensões Inteligentes e Amortecedores Ativos.",
+  "razao_social": "MARELLI SISTEMAS AUTOMOTIVOS INDUSTRIA E COMERCIO BRASIL LTDA",
+  "nome_fantasia": "MARELLI",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 182420185.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 4042,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 124,
+  "nome": "BATERIA ARENOSA DE AR COMPRIMIDO INTEGRADA A INTELIGENCIA ARTIFCIAL",
+  "razao_social": "MAXI PARTS INDÚSTRIA E COMÉRCIO DE AUTOPEÇAS LTDA",
+  "nome_fantasia": "MAXI PARTS",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 20244120.66,
+  "duracao_meses": 24,
+  "retorno_meses": 60,
+  "empregados_atuais": 12,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Pombos",
+    "cod_ibge": "2611309",
+    "cod_rgi": "260005"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 125,
+  "nome": "Viabilização de fabricação nacional de Teleféricos tipo Pinça Desengatável para Mobilidade Urbana no Brasil",
+  "razao_social": "METALUMINIO PROJETOS E MONTAGENS LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 24350000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 54,
+  "empregados_atuais": 21,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Barbalha",
+    "cod_ibge": "2301901",
+    "cod_rgi": "230011"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 126,
+  "nome": "KORE ENERGY SYSTEMS: SOBERANIA ENERGÉTICA E TECNOLÓGICA.  PLANTA PILOTO INTEGRADA DE GERAÇÃO E ARMAZENAMENTO DE ENERGIA COM VERTICALIZAÇÃO COMPLETA DO POLISSILÍCIO AO MÓDULO SOLAR MAIS VERDE DO MUNDO E ARMAZENAMENTO DE ENERGIA INTELIGENTE E SUSTENTÁVEL NO FORMATO BESS",
+  "razao_social": "Mh2 Solucoes em Projetos LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 391817700.0,
+  "duracao_meses": 36,
+  "retorno_meses": 72,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Mata De São João",
+    "cod_ibge": "2921005",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "São Sebastião Do Passé",
+    "cod_ibge": "2929503",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 80
+  }
+ },
+ {
+  "id": 127,
+  "nome": "Projeto MIGMA Floriano: Hidrogênio e Metanol Verde com Biomassa e Emissões Negativas, Integrado à Geração de Créditos de Carbono",
+  "razao_social": "MIGMA ENERGY INTELIGENT SOLUTION SPE S/A",
+  "nome_fantasia": "Migma",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 2893641960.0,
+  "duracao_meses": 60,
+  "retorno_meses": 252,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Floriano",
+    "cod_ibge": "2203909",
+    "cod_rgi": "220017"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 350,
+   "diretos_operacao": 176,
+   "indiretos_operacao": 264
+  }
+ },
+ {
+  "id": 128,
+  "nome": "FICOCIANINA ATRAVÉS DA SPIRULINA (Arthrospira platensis)",
+  "razao_social": "Mocó Agropecuária Ltda EPP",
+  "nome_fantasia": "Fazenda Tamanduá",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 11367149.38,
+  "duracao_meses": 15,
+  "retorno_meses": 80,
+  "empregados_atuais": 80,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Santa Teresinha",
+    "cod_ibge": "2513802",
+    "cod_rgi": "250009"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 8
+  }
+ },
+ {
+  "id": 129,
+  "nome": "Resiliência na Mobilidade Urbana com aplicação de sistemas de armazenamento de energia em bateria - “BESS” (Battery Energy Storage System) e Inteligência Artificial “IA”",
+  "razao_social": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+  "nome_fantasia": "Motiva",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 24529000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 84,
+  "empregados_atuais": 17124,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 130,
+  "nome": "Moura Energia Como Serviço - Servitização de Sistemas de Armazenamento de Energia",
+  "razao_social": "Moura Energia LTDA",
+  "nome_fantasia": "Moura Energia",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 300000000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 60,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Belo Jardim",
+    "cod_ibge": "2601706",
+    "cod_rgi": "260012"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 131,
+  "nome": "Projeto para Desenvolvimento de Metodologias Genômicas Inovadoras",
+  "razao_social": "NeoGenomica Análises Genômicas Ltda.",
+  "nome_fantasia": null,
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 16693133.33,
+  "duracao_meses": 36,
+  "retorno_meses": 112,
+  "empregados_atuais": 14,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 15,
+   "diretos_operacao": 25,
+   "indiretos_implantacao": 25,
+   "indiretos_operacao": 40
+  }
+ },
+ {
+  "id": 132,
+  "nome": "NORDESTEH2V - HIDROGÊNIO VERDE E AMÔNIA SUSTENTÁVEL",
+  "razao_social": "NET CONSTRUÇÃO DE EDIFÍCIO LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 21000000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 12,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "Lucena",
+    "cod_ibge": "2508604",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 133,
+  "nome": "NewH2V - Novas tecnologias eletrolíticas para a geração sustentável de hidrogênio verde a partir de águas residuárias industriais",
+  "razao_social": "NEWSUN ENERGY BRAZIL S.A.",
+  "nome_fantasia": "NEWSUN ENERGY BRAZIL",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 34300000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 72,
+  "empregados_atuais": 81,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Barbalha",
+    "cod_ibge": "2301901",
+    "cod_rgi": "230011"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 15,
+   "diretos_operacao": 10,
+   "indiretos_sem_fase": 80
+  }
+ },
+ {
+  "id": 134,
+  "nome": "NEOBIOCAR - Desenvolvimento de biomateriais a partir de fibras naturais, visando eficiência energética e descarbonização no setor automotivo.",
+  "razao_social": "NORPLAST - Injeção de Termoplásticos LTDA",
+  "nome_fantasia": "Norplast",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 16786242.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 390,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 135,
+  "nome": "GERAÇÃO DE HIDROGÊNIO VERDE POR ROTA BIOLÓGICA DA DECOMPOSIÇÃO ANAERÓBICA DE RESÍDUOS DE CASCA FRUTA E DE ABATEDOUROS MUNICIPAIS PARA INSERÇÃO NA INDÚSTRIA DE PRODUÇÃO DE ALIMENTOS E CULTIVO PROTEGIDO EM ESTUFAS AGRÍCOLAS. UMA ALTERNATIVA ENERGÉTICA VERDE E SUSTENTÁVEL PARA A PRODUÇÃO DE ALIMENTOS.",
+  "razao_social": "Nossa Fruta Brasil Indústria de Alimentos LTDA",
+  "nome_fantasia": "Nossa Fruta",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 49627987.79,
+  "duracao_meses": 36,
+  "retorno_meses": 15,
+  "empregados_atuais": 337,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Pereiro",
+    "cod_ibge": "2310803",
+    "cod_rgi": "230007"
+   }
+  ],
+  "empregos": {
+   "diretos_operacao": 20,
+   "indiretos_operacao": 80
+  }
+ },
+ {
+  "id": 136,
+  "nome": "PLATAFORMA BIOFARM CACAU: A BIOECONOMIA CIRCULAR COMO VETOR DE INOVAÇÃO E VALORIZAÇÃO INTEGRAL DA CADEIA DO CACAU NO NORDESTE.",
+  "razao_social": "NUTRIVI REPRESENTAÇÃO, IMPORTAÇÃO E COMÉRCIO LTDA",
+  "nome_fantasia": "GRUPO NUTRIVI",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 44500000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 30,
+  "empregados_atuais": 13,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Ilhéus",
+    "cod_ibge": "2913606",
+    "cod_rgi": "290007"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 120,
+   "diretos_operacao": 125
+  }
+ },
+ {
+  "id": 137,
+  "nome": "Oz.Earth Máquinas - Operação Mossoró/RN",
+  "razao_social": "OZ EARTH PATICIPACOES S A",
+  "nome_fantasia": "BE.EARTH HOLDING",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 61200000.0,
+  "duracao_meses": 15,
+  "retorno_meses": 37,
+  "empregados_atuais": 20,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Mossoró",
+    "cod_ibge": "2408003",
+    "cod_rgi": "240009"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 70,
+   "indiretos_sem_fase": 350
+  }
+ },
+ {
+  "id": 138,
+  "nome": "Gaseificador Halo Térmico de Resíduos e Produção de Carbono de Alta Porosidade e Hidrogênio Verde",
+  "razao_social": "Perville Engenharia e Empreendimentos Ltda",
+  "nome_fantasia": "Perville Construtora",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 32874043.31,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 164,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Cairu",
+    "cod_ibge": "2905404",
+    "cod_rgi": "290005"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 139,
+  "nome": "Startup: CannCare IA – Centro de Pesquisa em Cannabis Medicinal Sustentável, IA e Saúde Integrativa",
+  "razao_social": "PINA & BRITTO PRODUTOS FITOTERAPICOS SOCIEDADE LTDA",
+  "nome_fantasia": "CANNCARE IA",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 52500000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 48,
+  "empregados_atuais": 50,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Itaberaba",
+    "cod_ibge": "2914703",
+    "cod_rgi": "290031"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 200,
+   "indiretos_sem_fase": 500
+  }
+ },
+ {
+  "id": 140,
+  "nome": "Controle Final Automático",
+  "razao_social": "Pireli Pneus Ltda",
+  "nome_fantasia": null,
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 42008000.0,
+  "duracao_meses": 18,
+  "retorno_meses": 53,
+  "empregados_atuais": 1356,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Feira De Santana",
+    "cod_ibge": "2910800",
+    "cod_rgi": "290029"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 229,
+   "indiretos_sem_fase": 572
+  }
+ },
+ {
+  "id": 141,
+  "nome": "Reciclagem completa de Pneus e Plastico para redução de CO2 na Bahia",
+  "razao_social": "PLT RECICLAGEM LTDA",
+  "nome_fantasia": "PLT RECICLAGEM",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 23000000.0,
+  "duracao_meses": 18,
+  "retorno_meses": 36,
+  "empregados_atuais": 85,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Luís Eduardo Magalhães",
+    "cod_ibge": "2919553",
+    "cod_rgi": "290018"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 60,
+   "indiretos_sem_fase": 180
+  }
+ },
+ {
+  "id": 142,
+  "nome": "Implantação de Fábrica de Servidores de IA de Última Geração com Refrigeração Líquida e Desenvolvimento Piloto de Data Center Verde",
+  "razao_social": "POSITIVO TECNOLOGIA S.A.",
+  "nome_fantasia": "POSITIVO TECNOLOGIA",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 76375000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 7500,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Ilhéus",
+    "cod_ibge": "2913606",
+    "cod_rgi": "290007"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 36
+  }
+ },
+ {
+  "id": 143,
+  "nome": "Sistematização de Negócios Descarbonizante  via blockchain integrando ativos ambientais do SBCE como controversia da Resoluão CEC 11",
+  "razao_social": "Power Water do Brasil S.A",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis",
+   "Bioeconomia",
+   "Data center verde",
+   "Automotivo"
+  ],
+  "orcamento": 26824942.8,
+  "duracao_meses": 24,
+  "retorno_meses": 24,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 144,
+  "nome": "Centro de P&D em H2VL na Bahia: Planta Piloto, Certificações e IA para a Cadeia de Hidrogênio Verde Liquefeito",
+  "razao_social": "ProtosCapim Consultoria Sustentável LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 64771830.0,
+  "duracao_meses": 20,
+  "retorno_meses": 60,
+  "empregados_atuais": 3,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "São Sebastião Do Passé",
+    "cod_ibge": "2929503",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Caiçara Do Norte",
+    "cod_ibge": "2401859",
+    "cod_rgi": "240005"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 6
+  }
+ },
+ {
+  "id": 145,
+  "nome": "Fábrica de Inovação Verde: Bioativos Naturais para a Indústria Sustentável",
+  "razao_social": "Q.I. QUIMICA INTELIGENTE SOLUCOES E ESPECIALIDADES LTDA",
+  "nome_fantasia": "Q.I.",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 19297200.0,
+  "duracao_meses": 36,
+  "retorno_meses": 96,
+  "empregados_atuais": 11,
+  "municipios": [
+   {
+    "uf": "PB",
+    "nome": "São João Do Cariri",
+    "cod_ibge": "2514008",
+    "cod_rgi": "250005"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 10
+  }
+ },
+ {
+  "id": 146,
+  "nome": "Projeto Fraternité - Fase 1",
+  "razao_social": "Qair H2 Brasil S.A",
+  "nome_fantasia": null,
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 335243694.18,
+  "duracao_meses": 30,
+  "retorno_meses": 152,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 150,
+   "diretos_operacao": 25,
+   "indiretos_implantacao": 400,
+   "indiretos_operacao": 80
+  }
+ },
+ {
+  "id": 147,
+  "nome": "Bioprospecção Sustentável de Compostos Bioativos a partir da Película de Côco praia (Cocos nucifera)",
+  "razao_social": "Qualis Biotec Consultoria em Biotecnologia LTDA",
+  "nome_fantasia": "Qualis Biotec",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 10100000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 60,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 50,
+   "indiretos_sem_fase": 150
+  }
+ },
+ {
+  "id": 148,
+  "nome": "Software Integrado de Simulação, Controle e Inteligência Artificial para Mistura de Hidrogênio Verde, Biometano e Gás Natural em Redes de Gás com Planta-Piloto no Nordeste",
+  "razao_social": "QUALITY CH LTDA",
+  "nome_fantasia": "QUALITY",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 15571978.0,
+  "duracao_meses": 36,
+  "retorno_meses": 90,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Lauro De Freitas",
+    "cod_ibge": "2919207",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Nordestina",
+    "cod_ibge": "2922656",
+    "cod_rgi": "290032"
+   },
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 10,
+   "indiretos_sem_fase": 10
+  }
+ },
+ {
+  "id": 149,
+  "nome": "CER-NE (Corredor de Energia e Recarga para o Nordeste)",
+  "razao_social": "Quarkx Serviços e Tecnologia Eletrônica",
+  "nome_fantasia": "Quarkx",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 13391338.45,
+  "duracao_meses": 36,
+  "retorno_meses": 47,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   },
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   },
+   {
+    "uf": "SE",
+    "nome": "Aracaju",
+    "cod_ibge": "2800308",
+    "cod_rgi": "280001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   },
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 600,
+   "indiretos_sem_fase": 2000
+  }
+ },
+ {
+  "id": 150,
+  "nome": "Projeto ReciAço: Superligas e Aço Verde Sustentável",
+  "razao_social": "RECIACO INDUSTRIA DE TRANSFORMACAO DE ACO LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 27500000.0,
+  "duracao_meses": 20,
+  "retorno_meses": 24,
+  "empregados_atuais": 350,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Macaíba",
+    "cod_ibge": "2407104",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 120
+  }
+ },
+ {
+  "id": 151,
+  "nome": "UNIDADE DE APROVEITAMENTO DE PNEUS INSERVÍVEIS PARA PRODUÇÃO DE HIDROGÊNIO E CARBON BLACK ATRAVÉS DE PIRÓLISE NO SUL DA BAHIA",
+  "razao_social": "RECICLABRASIL GESTÃO AMBIENTAL E LOGÍSTICA REVERSA LTDA",
+  "nome_fantasia": "RECICLABRASIL",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 77260000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 30,
+  "empregados_atuais": 24,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Itabuna",
+    "cod_ibge": "2914802",
+    "cod_rgi": "290007"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 24,
+   "indiretos_sem_fase": 50
+  }
+ },
+ {
+  "id": 152,
+  "nome": "SERTÃO VERDE: Sistema Integrado e Otimizado de Energia Renovável, Armazenamento e Data Center Verde com Resfriamento por Imersão e Gêmeo Digital no Semiárido Baiano",
+  "razao_social": "Renova Energia S.A.",
+  "nome_fantasia": "Renova",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 1209500010.0,
+  "duracao_meses": 24,
+  "retorno_meses": 78,
+  "empregados_atuais": 161,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Igaporã",
+    "cod_ibge": "2913408",
+    "cod_rgi": "290016"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 153,
+  "nome": "Vanguarda-RN: Rota Tecnológica para Produção de Ligas Fe-W a partir de Resíduos de Scheelita visando Aplicações no Setor Automotivo e de Máquinas Agrícolas",
+  "razao_social": "RN MATERIALS INDUSTRIA E COMÉRCIO LTDA",
+  "nome_fantasia": "RNMaterials",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 17336500.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 20
+  }
+ },
+ {
+  "id": 154,
+  "nome": "Desenvolvimento de nova moto elétrica: projeto do veículo e construção de planta-piloto no interior do Nordeste",
+  "razao_social": "SANTA FE EMPREENDIMENTOS LTDA",
+  "nome_fantasia": "SANTA FÉ",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 12450000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 48,
+  "empregados_atuais": 8,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "São José Do Belmonte",
+    "cod_ibge": "2613503",
+    "cod_rgi": "260013"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 155,
+  "nome": "Plataforma Sustentável de Bioinovação Farmacêutica e Cosmética na Região Nordeste",
+  "razao_social": "Santana Biotec Inova Simples",
+  "nome_fantasia": "Santana Biotec",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 12500000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Santana Do Maranhão",
+    "cod_ibge": "2110237",
+    "cod_rgi": "210007"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 80,
+   "indiretos_sem_fase": 200
+  }
+ },
+ {
+  "id": 156,
+  "nome": "Pajé Biotech– Plataforma de Análise Genética de Espécies Biotecnológicas",
+  "razao_social": "SCIENCE BIOTECH E GAMES LTDA",
+  "nome_fantasia": "SCIENCE BIOTECH E GA",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 51553424.08,
+  "duracao_meses": 48,
+  "retorno_meses": 36,
+  "empregados_atuais": 2,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Joaquim Gomes",
+    "cod_ibge": "2703809",
+    "cod_rgi": "270001"
+   },
+   {
+    "uf": "AL",
+    "nome": "São Sebastião",
+    "cod_ibge": "2708808",
+    "cod_rgi": "270007"
+   },
+   {
+    "uf": "AL",
+    "nome": "Palmeira Dos Índios",
+    "cod_ibge": "2706307",
+    "cod_rgi": "270008"
+   },
+   {
+    "uf": "AL",
+    "nome": "Palestina",
+    "cod_ibge": "2706208",
+    "cod_rgi": "270011"
+   },
+   {
+    "uf": "AL",
+    "nome": "Pariconha",
+    "cod_ibge": "2706422",
+    "cod_rgi": "270009"
+   },
+   {
+    "uf": "AL",
+    "nome": "Inhapi",
+    "cod_ibge": "2703304",
+    "cod_rgi": "270009"
+   },
+   {
+    "uf": "PE",
+    "nome": "Jatobá",
+    "cod_ibge": "2608057",
+    "cod_rgi": "260013"
+   },
+   {
+    "uf": "PE",
+    "nome": "Petrolândia",
+    "cod_ibge": "2611002",
+    "cod_rgi": "260013"
+   },
+   {
+    "uf": "PE",
+    "nome": "Tacaratu",
+    "cod_ibge": "2614808",
+    "cod_rgi": "260013"
+   },
+   {
+    "uf": "PE",
+    "nome": "Inajá",
+    "cod_ibge": "2607000",
+    "cod_rgi": "260011"
+   },
+   {
+    "uf": "PE",
+    "nome": "Floresta",
+    "cod_ibge": "2605707",
+    "cod_rgi": "260013"
+   },
+   {
+    "uf": "PE",
+    "nome": "Carnaubeira Da Penha",
+    "cod_ibge": "2603926",
+    "cod_rgi": "260013"
+   },
+   {
+    "uf": "PE",
+    "nome": "Cabrobó",
+    "cod_ibge": "2603009",
+    "cod_rgi": "260017"
+   },
+   {
+    "uf": "MA",
+    "nome": "Cururupu",
+    "cod_ibge": "2103703",
+    "cod_rgi": "210008"
+   },
+   {
+    "uf": "MA",
+    "nome": "Pinheiro",
+    "cod_ibge": "2108603",
+    "cod_rgi": "210002"
+   },
+   {
+    "uf": "MA",
+    "nome": "Alcântara",
+    "cod_ibge": "2100204",
+    "cod_rgi": "210001"
+   },
+   {
+    "uf": "MA",
+    "nome": "Guimarães",
+    "cod_ibge": "2104909",
+    "cod_rgi": "210008"
+   },
+   {
+    "uf": "MA",
+    "nome": "Cedral",
+    "cod_ibge": "2103109",
+    "cod_rgi": "210008"
+   },
+   {
+    "uf": "MA",
+    "nome": "São Vicente Ferrer",
+    "cod_ibge": "2111706",
+    "cod_rgi": "210005"
+   },
+   {
+    "uf": "MA",
+    "nome": "Cajapió",
+    "cod_ibge": "2102408",
+    "cod_rgi": "210005"
+   },
+   {
+    "uf": "MA",
+    "nome": "São João Batista",
+    "cod_ibge": "2111003",
+    "cod_rgi": "210005"
+   },
+   {
+    "uf": "MA",
+    "nome": "Olinda Nova Do Maranhão",
+    "cod_ibge": "2107456",
+    "cod_rgi": "210005"
+   },
+   {
+    "uf": "MA",
+    "nome": "Matinha",
+    "cod_ibge": "2106508",
+    "cod_rgi": "210005"
+   },
+   {
+    "uf": "MA",
+    "nome": "Viana",
+    "cod_ibge": "2112803",
+    "cod_rgi": "210005"
+   },
+   {
+    "uf": "MA",
+    "nome": "Penalva",
+    "cod_ibge": "2108306",
+    "cod_rgi": "210005"
+   },
+   {
+    "uf": "MA",
+    "nome": "Anajatuba",
+    "cod_ibge": "2100709",
+    "cod_rgi": "210004"
+   },
+   {
+    "uf": "MA",
+    "nome": "Santa Rita",
+    "cod_ibge": "2110203",
+    "cod_rgi": "210001"
+   },
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Lauro De Freitas",
+    "cod_ibge": "2919207",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Maragogipe",
+    "cod_ibge": "2920601",
+    "cod_rgi": "290006"
+   },
+   {
+    "uf": "BA",
+    "nome": "Cachoeira",
+    "cod_ibge": "2904902",
+    "cod_rgi": "290004"
+   },
+   {
+    "uf": "BA",
+    "nome": "Santo Amaro",
+    "cod_ibge": "2928604",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Feira De Santana",
+    "cod_ibge": "2910800",
+    "cod_rgi": "290029"
+   },
+   {
+    "uf": "BA",
+    "nome": "Vitória Da Conquista",
+    "cod_ibge": "2933307",
+    "cod_rgi": "290011"
+   },
+   {
+    "uf": "BA",
+    "nome": "Valença",
+    "cod_ibge": "2932903",
+    "cod_rgi": "290005"
+   },
+   {
+    "uf": "BA",
+    "nome": "Nilo Peçanha",
+    "cod_ibge": "2922607",
+    "cod_rgi": "290005"
+   },
+   {
+    "uf": "BA",
+    "nome": "Ilhéus",
+    "cod_ibge": "2913606",
+    "cod_rgi": "290007"
+   },
+   {
+    "uf": "BA",
+    "nome": "Una",
+    "cod_ibge": "2932507",
+    "cod_rgi": "290010"
+   },
+   {
+    "uf": "BA",
+    "nome": "Pau Brasil",
+    "cod_ibge": "2923902",
+    "cod_rgi": "290010"
+   },
+   {
+    "uf": "BA",
+    "nome": "Santa Cruz Cabrália",
+    "cod_ibge": "2927705",
+    "cod_rgi": "290009"
+   },
+   {
+    "uf": "BA",
+    "nome": "Porto Seguro",
+    "cod_ibge": "2925303",
+    "cod_rgi": "290009"
+   },
+   {
+    "uf": "BA",
+    "nome": "Prado",
+    "cod_ibge": "2925501",
+    "cod_rgi": "290008"
+   },
+   {
+    "uf": "BA",
+    "nome": "Itamaraju",
+    "cod_ibge": "2915601",
+    "cod_rgi": "290008"
+   },
+   {
+    "uf": "BA",
+    "nome": "Camamu",
+    "cod_ibge": "2905800",
+    "cod_rgi": "290005"
+   },
+   {
+    "uf": "BA",
+    "nome": "Itacaré",
+    "cod_ibge": "2914901",
+    "cod_rgi": "290007"
+   },
+   {
+    "uf": "BA",
+    "nome": "Igrapiúna",
+    "cod_ibge": "2913457",
+    "cod_rgi": "290005"
+   },
+   {
+    "uf": "BA",
+    "nome": "Cairu",
+    "cod_ibge": "2905404",
+    "cod_rgi": "290005"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 250,
+   "indiretos_sem_fase": 500
+  }
+ },
+ {
+  "id": 157,
+  "nome": "Desenvolvimento do projeto Complexo Eólico Irapuã Integrado ao Sistema de Armazenamento de Energia e Data Center Verde: Estruturação de Ativo Ready-to-Build para Transição Energética, Digitalização Sustentável e Desenvolvimento Regional no Nordeste",
+  "razao_social": "SER SISTEMAS DE ENERGIA RENOVAVEL LTDA.",
+  "nome_fantasia": "SER RENOVÁVEIS",
+  "eixos": [
+   "Energias renováveis",
+   "Data center verde"
+  ],
+  "orcamento": 25085000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 96,
+  "empregados_atuais": 27,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Ibiapina",
+    "cod_ibge": "2305308",
+    "cod_rgi": "230016"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 4275
+  }
+ },
+ {
+  "id": 158,
+  "nome": "Data Center Verde BTM",
+  "razao_social": "Serena Desenvolvimento de Energia 35 S.A.",
+  "nome_fantasia": null,
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 54700000.0,
+  "duracao_meses": 9,
+  "retorno_meses": 48,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Gentio Do Ouro",
+    "cod_ibge": "2911303",
+    "cod_rgi": "290021"
+   }
+  ],
+  "empregos": {
+   "total_implantacao": 50,
+   "total_operacao": 10
+  }
+ },
+ {
+  "id": 159,
+  "nome": "Implantação de nova empresa com foco no fornecimento de serviços de armazenamento de energia através de sistemas BESS, gestão inteligente de energia e microredes a clientes em diversos segmentos como industrias, agronegócio, geradores de energia.",
+  "razao_social": "SINGAPORE WINDEY INTERNATIONAL PTE. LTD.",
+  "nome_fantasia": "SINGAPORE WINDEY INT",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 332755464.22,
+  "duracao_meses": 240,
+  "retorno_meses": 162,
+  "empregados_atuais": 4500,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 10
+  }
+ },
+ {
+  "id": 160,
+  "nome": "Polo de Produção de Hidrogênio Verde de Larga Escala no município de Bacabeira-MA para Descarbonização Industrial e Energética.",
+  "razao_social": "SL ENERGIAS S/A",
+  "nome_fantasia": "SL ENERGIAS S/A",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 195157000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 60,
+  "empregados_atuais": 5,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Bacabeira",
+    "cod_ibge": "2101251",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 130,
+   "indiretos_sem_fase": 270
+  }
+ },
+ {
+  "id": 161,
+  "nome": "DATA CENTER VERDE COM SUPORTE DE GERAÇÃO FOTOVOLTAICA COM BESS E GERAÇÃO Á GÁS POR MICROTURBINAS EM MICROREDE ELÉTRICA",
+  "razao_social": "SOLARSTROM CONSULTORIA E ENGENHARIA LTDA",
+  "nome_fantasia": "SOLARSTROM",
+  "eixos": [
+   "Energias renováveis",
+   "Data center verde"
+  ],
+  "orcamento": 493767346.32,
+  "duracao_meses": 24,
+  "retorno_meses": 167,
+  "empregados_atuais": 2,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Açu",
+    "cod_ibge": "2400208",
+    "cod_rgi": "240011"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 2500,
+   "diretos_operacao": 150,
+   "indiretos_implantacao": 5000
+  }
+ },
+ {
+  "id": 162,
+  "nome": "Projeto Solatio Piauí: Implantação de Planta de Hidrogênio Verde e Fertilizantes Nitrogenados para Descarbonização e Soberania da Agricultura Brasileira",
+  "razao_social": "SOLATIO HIDROGENIO PIAUI GESTAO DE PROJETOS LTDA",
+  "nome_fantasia": "SOLATIO H2V PIAUI",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 1874540821.36,
+  "duracao_meses": 42,
+  "retorno_meses": 42,
+  "empregados_atuais": 45,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 2300,
+   "diretos_operacao": 400,
+   "indiretos_implantacao": 3000,
+   "indiretos_operacao": 1050
+  }
+ },
+ {
+  "id": 163,
+  "nome": "Energy Vision: Plataforma Digital com Armazenamento Híbrido, Digital Twin e Blockchain para Otimizar a Integração de Renováveis no Nordeste",
+  "razao_social": "Synergy Solutions Ltda",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 58000000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 72,
+  "empregados_atuais": 12,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Ipojuca",
+    "cod_ibge": "2607208",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Mossoró",
+    "cod_ibge": "2408003",
+    "cod_rgi": "240009"
+   },
+   {
+    "uf": "CE",
+    "nome": "Sobral",
+    "cod_ibge": "2312908",
+    "cod_rgi": "230015"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 40,
+   "indiretos_implantacao": 120
+  }
+ },
+ {
+  "id": 164,
+  "nome": "“Ônibus Sustentável Brasil: Retrofit com Kit de Conversão Híbrida (Etanol+ Elétrico) para Frotas Urbanas, Impulsionando a Transição Energética e a Economia Verde no Nordeste”",
+  "razao_social": "TACOM PROJETOS DE BILHETAGEM INTELIGENTE LTDA",
+  "nome_fantasia": "TACOM",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 28250000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 48,
+  "empregados_atuais": 60,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 165,
+  "nome": "H2Graf Nordeste – Transformando o Piauí em Hub Internacional de Inovação, Industrialização e Exportação de Tecnologias de Hidrogênio Verde, Biocombustíveis e Eletrônica Nacional para Mobilidade e Energia Limpa",
+  "razao_social": "TECNOLOGIA QUANTUM INDUSTRIA ELETRONICA LTDA",
+  "nome_fantasia": "Quantum Group",
+  "eixos": [
+   "Energias renováveis",
+   "Data center verde",
+   "Hidrogênio verde",
+   "Automotivo"
+  ],
+  "orcamento": 80600000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 48,
+  "empregados_atuais": 90,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   },
+   {
+    "uf": "PI",
+    "nome": "Teresina",
+    "cod_ibge": "2211001",
+    "cod_rgi": "220001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 500,
+   "indiretos_sem_fase": 2000
+  }
+ },
+ {
+  "id": 166,
+  "nome": "Desenvolvimento de sistema de resfriamento de Data Centers a base de água “pulverizada” em gotículas minúsculas por dispersão ultrassônica",
+  "razao_social": "TECNOSUL COMPANY LTDA",
+  "nome_fantasia": "TECNOSUL",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 20575000.0,
+  "duracao_meses": 33,
+  "retorno_meses": 93,
+  "empregados_atuais": 100,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Luís Eduardo Magalhães",
+    "cod_ibge": "2919553",
+    "cod_rgi": "290018"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 167,
+  "nome": "Desenvolvimento de sistema inovador de armazenamento de energia renovável para drones agrícolas, baseado em hidrogênio verde.",
+  "razao_social": "TECNOSUL TECHNOLOGY INDUSTRIAL LTDA",
+  "nome_fantasia": "GTEEX",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 23819000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 60,
+  "empregados_atuais": 55,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Ilhéus",
+    "cod_ibge": "2913606",
+    "cod_rgi": "290007"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 5
+  }
+ },
+ {
+  "id": 168,
+  "nome": "LUMEN – Data Center Verde de Inteligência Artificial para Pesquisa, Soberania Digital, Exportação de Serviços e Inovação Tecnológica no Nordeste",
+  "razao_social": "TED IA LTDA",
+  "nome_fantasia": "TED IA",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 600000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 36,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   },
+   {
+    "uf": "MA",
+    "nome": "Imperatriz",
+    "cod_ibge": "2105302",
+    "cod_rgi": "210019"
+   },
+   {
+    "uf": "MA",
+    "nome": "Bacabeira",
+    "cod_ibge": "2101251",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 200,
+   "diretos_operacao": 150
+  }
+ },
+ {
+  "id": 169,
+  "nome": "UPY DATA CENTER (DATA CENTER VERDE)",
+  "razao_social": "Telecomunicacoes Nordeste Ltda",
+  "nome_fantasia": "MAXX",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 72500000.0,
+  "duracao_meses": 18,
+  "retorno_meses": 96,
+  "empregados_atuais": 96,
+  "municipios": [
+   {
+    "uf": "MA",
+    "nome": "Bacabeira",
+    "cod_ibge": "2101251",
+    "cod_rgi": "210001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 170,
+  "nome": "Data Center Verde Pioneiro: Inovação em Resfriamento Líquido e Eficiência Energética para a Digitalização Sustentável do Nordeste",
+  "razao_social": "Telequip Telecomunicações e Equipamentos LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 76950000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 60,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 171,
+  "nome": "EcoCharger Nordeste: Mobilidade Sustentável Interligada",
+  "razao_social": "TIAGO FLORENCIO DE OLIVEIRA FEITOSA SERVICOS ADMINISTRATIVOS LTDA",
+  "nome_fantasia": "JPT GESTÃO",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 75046698.5,
+  "duracao_meses": 12,
+  "retorno_meses": 48,
+  "empregados_atuais": 32,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   },
+   {
+    "uf": "CE",
+    "nome": "Fortaleza",
+    "cod_ibge": "2304400",
+    "cod_rgi": "230001"
+   },
+   {
+    "uf": "MA",
+    "nome": "São Luís",
+    "cod_ibge": "2111300",
+    "cod_rgi": "210001"
+   },
+   {
+    "uf": "PB",
+    "nome": "João Pessoa",
+    "cod_ibge": "2507507",
+    "cod_rgi": "250001"
+   },
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   },
+   {
+    "uf": "PI",
+    "nome": "Teresina",
+    "cod_ibge": "2211001",
+    "cod_rgi": "220001"
+   },
+   {
+    "uf": "RN",
+    "nome": "Natal",
+    "cod_ibge": "2408102",
+    "cod_rgi": "240001"
+   },
+   {
+    "uf": "SE",
+    "nome": "Aracaju",
+    "cod_ibge": "2800308",
+    "cod_rgi": "280001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 200
+  }
+ },
+ {
+  "id": 172,
+  "nome": "Programa Integrado de Modelagem visando a estabilidade e continuidade da geração de energias renováveis através de diferentes soluções de armazenamento.",
+  "razao_social": "TOTALENERGIES EP BRASIL LTDA",
+  "nome_fantasia": "TOTALENERGIES",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 165000000.0,
+  "duracao_meses": 60,
+  "retorno_meses": 120,
+  "empregados_atuais": 260,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Bom Jesus Da Lapa",
+    "cod_ibge": "2903904",
+    "cod_rgi": "290017"
+   },
+   {
+    "uf": "BA",
+    "nome": "Várzea Nova",
+    "cod_ibge": "2933158",
+    "cod_rgi": "290030"
+   },
+   {
+    "uf": "BA",
+    "nome": "Morro Do Chapéu",
+    "cod_ibge": "2921708",
+    "cod_rgi": "290020"
+   },
+   {
+    "uf": "BA",
+    "nome": "Campo Formoso",
+    "cod_ibge": "2906006",
+    "cod_rgi": "290023"
+   },
+   {
+    "uf": "RN",
+    "nome": "São José Do Campestre",
+    "cod_ibge": "2412302",
+    "cod_rgi": "240002"
+   },
+   {
+    "uf": "RN",
+    "nome": "Serra De São Bento",
+    "cod_ibge": "2413300",
+    "cod_rgi": "240002"
+   },
+   {
+    "uf": "RN",
+    "nome": "Currais Novos",
+    "cod_ibge": "2403103",
+    "cod_rgi": "240008"
+   },
+   {
+    "uf": "RN",
+    "nome": "Campo Redondo",
+    "cod_ibge": "2402105",
+    "cod_rgi": "240004"
+   },
+   {
+    "uf": "RN",
+    "nome": "São Tomé",
+    "cod_ibge": "2412906",
+    "cod_rgi": "240006"
+   },
+   {
+    "uf": "RN",
+    "nome": "Lajes",
+    "cod_ibge": "2406700",
+    "cod_rgi": "240011"
+   },
+   {
+    "uf": "RN",
+    "nome": "Caiçara Do Rio Do Vento",
+    "cod_ibge": "2401909",
+    "cod_rgi": "240006"
+   },
+   {
+    "uf": "RN",
+    "nome": "Riachuelo",
+    "cod_ibge": "2410900",
+    "cod_rgi": "240006"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 173,
+  "nome": "Implantação do Centro de Inovação em Bioativos Naturais da True Source para o Desenvolvimento de Suplementos Sustentáveis com Base na Biodiversidade Brasileira",
+  "razao_social": "TRUE BRANDS DISTRIBUIDORA DE PRODUTOS SAUDAVEIS LTDA",
+  "nome_fantasia": "True Source",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 15050000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 40,
+  "empregados_atuais": 107,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Recife",
+    "cod_ibge": "2611606",
+    "cod_rgi": "260001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 20,
+   "indiretos_sem_fase": 300
+  }
+ },
+ {
+  "id": 174,
+  "nome": "Datahub Solar Flutuante do Pecém - Resfriamento por Imersão em Modelo Prosumidor",
+  "razao_social": "UAPE ENERGIAS SOLARES LTDA",
+  "nome_fantasia": "UAPE",
+  "eixos": [
+   "Energias renováveis",
+   "Data center verde"
+  ],
+  "orcamento": 233100000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 55,
+  "empregados_atuais": 2,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 120,
+   "diretos_operacao": 40,
+   "indiretos_implantacao": 250
+  }
+ },
+ {
+  "id": 175,
+  "nome": "Produção de Amônia Verde no Nordeste Brasileiro",
+  "razao_social": "UFV CRISTO REI I GERACAO DE ENERGIA SPE LTDA.",
+  "nome_fantasia": "UFV CRISTO REI I",
+  "eixos": [
+   "Hidrogênio verde"
+  ],
+  "orcamento": 600000000.0,
+  "duracao_meses": 24,
+  "retorno_meses": 96,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "RN",
+    "nome": "Açu",
+    "cod_ibge": "2400208",
+    "cod_rgi": "240011"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 800,
+   "diretos_operacao": 80
+  }
+ },
+ {
+  "id": 176,
+  "nome": "Projeto H2Mover-Pecém: Infraestrutura Compartilhada e Soluções Integradas de Mobilidade Pesada com Hidrogênio Verde",
+  "razao_social": "UNILINK TRANSPORTES INTEGRADOS LTDA",
+  "nome_fantasia": "UNILINK",
+  "eixos": [
+   "Hidrogênio verde",
+   "Automotivo"
+  ],
+  "orcamento": 33111700.0,
+  "duracao_meses": 36,
+  "retorno_meses": 116,
+  "empregados_atuais": 660,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 60,
+   "diretos_operacao": 10
+  }
+ },
+ {
+  "id": 177,
+  "nome": "Proposta de Trabalho - Sistema de Armazenamento de Energia em Bateria (BESS) a partir de uma Usina Fotovoltaica no interior do estado do Piauí",
+  "razao_social": "USINA FOTOVOLTAICA DEL I LTDA",
+  "nome_fantasia": "UFV DEL I",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 18774878.33,
+  "duracao_meses": 23,
+  "retorno_meses": 72,
+  "empregados_atuais": 1,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Dom Expedito Lopes",
+    "cod_ibge": "2203404",
+    "cod_rgi": "220009"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 50,
+   "indiretos_sem_fase": 150
+  }
+ },
+ {
+  "id": 178,
+  "nome": "Produção Sustentável de Sorbitol e Xilitol a partir da Biomassa da Cana-de-Açúcar: Integração da Usina Petribú à Bioeconomia de Biofarmacos",
+  "razao_social": "Usina Petribú S.A",
+  "nome_fantasia": "Usina Petribú",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 49215028.9,
+  "duracao_meses": 24,
+  "retorno_meses": 24,
+  "empregados_atuais": 4496,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Lagoa De Itaenga",
+    "cod_ibge": "2608503",
+    "cod_rgi": "260006"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 179,
+  "nome": "Vortex AI Energy: Microdatacenter Verde Integrado a Energia Solar para Edge AI e VPN no Semiárido Nordestino",
+  "razao_social": "V. A. Barbosa Ltda",
+  "nome_fantasia": "i4DATA",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 13800000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "Aquiraz",
+    "cod_ibge": "2301000",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 70,
+   "diretos_operacao": 30,
+   "indiretos_implantacao": 120,
+   "indiretos_operacao": 50
+  }
+ },
+ {
+  "id": 180,
+  "nome": "Valeo Power Tech Center - Brasil",
+  "razao_social": "Valeo Sistemas Automotivos LTDA",
+  "nome_fantasia": "Valeo",
+  "eixos": [
+   "Data center verde",
+   "Automotivo"
+  ],
+  "orcamento": 14840920.48,
+  "duracao_meses": 36,
+  "retorno_meses": 18,
+  "empregados_atuais": 1912,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Salvador",
+    "cod_ibge": "2927408",
+    "cod_rgi": "290001"
+   },
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 12
+  }
+ },
+ {
+  "id": 181,
+  "nome": "Desenvolvimento de fármacos sustentáveis a partir da baunilha natural.",
+  "razao_social": "VANILLA BRASIL INDUSTRIA E COM. E PRODUTOS ALIMENTICIOS LTDA",
+  "nome_fantasia": "VANILLA BRASIL",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 18440251.91,
+  "duracao_meses": 36,
+  "retorno_meses": 84,
+  "empregados_atuais": 29,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Lauro De Freitas",
+    "cod_ibge": "2919207",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 182,
+  "nome": "Solução Inovadora de Armazenamento de Energia em Baterias para Usinas Solares de GD",
+  "razao_social": "VIP AIR ENERGIAS RENOVAVEIS LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 34473460.57,
+  "duracao_meses": 12,
+  "retorno_meses": 60,
+  "empregados_atuais": 60,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Irecê",
+    "cod_ibge": "2914604",
+    "cod_rgi": "290020"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 60
+  }
+ },
+ {
+  "id": 183,
+  "nome": "Açai e Acerola de de alto valor biologico para a produção de suplementos e farmacos",
+  "razao_social": "Vitalbio Alimentos naturais",
+  "nome_fantasia": "Vitalbio",
+  "eixos": [
+   "Bioeconomia"
+  ],
+  "orcamento": 18750000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 48,
+  "empregados_atuais": 12,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "total_sem_fase": 695
+  }
+ },
+ {
+  "id": 184,
+  "nome": "Datacenter Verde Camaçari–BA",
+  "razao_social": "VOLTALIA ENERGIA DO BRASIL LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis",
+   "Data center verde"
+  ],
+  "orcamento": 40000000.0,
+  "duracao_meses": 20,
+  "retorno_meses": 86,
+  "empregados_atuais": 247,
+  "municipios": [
+   {
+    "uf": "BA",
+    "nome": "Camaçari",
+    "cod_ibge": "2905701",
+    "cod_rgi": "290001"
+   }
+  ],
+  "empregos": null
+ },
+ {
+  "id": 185,
+  "nome": "NH₃Bio Delta — Hub modular de H₂V e rota BIOMETANO a partir de biomassa de plâncton",
+  "razao_social": "XTTEST AUDITORIA, CERTIFICACAO E ASSESSORIA AMBIENTAL LTDA",
+  "nome_fantasia": null,
+  "eixos": [
+   "Energias renováveis",
+   "Hidrogênio verde"
+  ],
+  "orcamento": 48000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "PI",
+    "nome": "Parnaíba",
+    "cod_ibge": "2207702",
+    "cod_rgi": "220006"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 60,
+   "indiretos_sem_fase": 180
+  }
+ },
+ {
+  "id": 186,
+  "nome": "NeoBESS Brasil – Produção Nacional de Sistemas de Armazenamento em Contêineres, Eletropostos Solares Inteligentes e Kits Fotovoltaicos de Bombeamento para o Agronegócio, integrando o Complexo Industrial da Zenith em Agrestina-PE.",
+  "razao_social": "ZENITH ENERGY LTDA",
+  "nome_fantasia": "ZENITH ENERGY",
+  "eixos": [
+   "Energias renováveis",
+   "Automotivo"
+  ],
+  "orcamento": 50000000.0,
+  "duracao_meses": 18,
+  "retorno_meses": 60,
+  "empregados_atuais": 2,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Agrestina",
+    "cod_ibge": "2600302",
+    "cod_rgi": "260009"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 400,
+   "diretos_operacao": 250,
+   "indiretos_sem_fase": 1000
+  }
+ },
+ {
+  "id": 187,
+  "nome": "Estruturação modular em pré-moldados sustentáveis para habitação popular, galpões industriais e implantação de Data Center Verde no Complexo Industrial da Zenith em Agrestina-PE, com energia solar e armazenamento.",
+  "razao_social": "ZENITH PREMOLDADOS LTDA",
+  "nome_fantasia": "ZENITH PREMOLDADOS",
+  "eixos": [
+   "Energias renováveis",
+   "Data center verde"
+  ],
+  "orcamento": 101000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 0,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Agrestina",
+    "cod_ibge": "2600302",
+    "cod_rgi": "260009"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 400,
+   "diretos_operacao": 250,
+   "indiretos_sem_fase": 1000
+  }
+ },
+ {
+  "id": 188,
+  "nome": "Implantação de linha de produção de módulos fotovoltaicos de alta eficiência e desenvolvimento de baterias nacionais de longa duração no Complexo Industrial de Agrestina – PE.",
+  "razao_social": "ZENITH SOLAR DO BRASIL LTDA",
+  "nome_fantasia": "ZENITH SOLAR",
+  "eixos": [
+   "Energias renováveis"
+  ],
+  "orcamento": 281000000.0,
+  "duracao_meses": 36,
+  "retorno_meses": 60,
+  "empregados_atuais": 10,
+  "municipios": [
+   {
+    "uf": "PE",
+    "nome": "Agrestina",
+    "cod_ibge": "2600302",
+    "cod_rgi": "260009"
+   }
+  ],
+  "empregos": {
+   "diretos_implantacao": 500,
+   "diretos_operacao": 300,
+   "indiretos_sem_fase": 1200
+  }
+ },
+ {
+  "id": 189,
+  "nome": "Brazil.I.A.N Center – Centro de Inovação Avançada Nacional em Supercomputação Sustentável",
+  "razao_social": "Zoomtech LTDA",
+  "nome_fantasia": "Zoomtech",
+  "eixos": [
+   "Data center verde"
+  ],
+  "orcamento": 500000000.0,
+  "duracao_meses": 30,
+  "retorno_meses": 48,
+  "empregados_atuais": 202,
+  "municipios": [
+   {
+    "uf": "CE",
+    "nome": "São Gonçalo Do Amarante",
+    "cod_ibge": "2312403",
+    "cod_rgi": "230001"
+   }
+  ],
+  "empregos": {
+   "total_implantacao": 3000,
+   "total_operacao": 100
+  }
+ },
+ {
+  "id": 190,
+  "nome": "Rastreador Nacional Programável para Autonomia Tecnológica e Gestão Inteligente de Frota",
+  "razao_social": "ZUQ PERFORMANCE INTELIGENTE LTDA",
+  "nome_fantasia": "ZUQ PERFORMANCE",
+  "eixos": [
+   "Automotivo"
+  ],
+  "orcamento": 29976000.0,
+  "duracao_meses": 48,
+  "retorno_meses": 58,
+  "empregados_atuais": 51,
+  "municipios": [
+   {
+    "uf": "AL",
+    "nome": "Maceió",
+    "cod_ibge": "2704302",
+    "cod_rgi": "270001"
+   }
+  ],
+  "empregos": {
+   "diretos_sem_fase": 40,
+   "indiretos_sem_fase": 200
+  }
+ }
+]

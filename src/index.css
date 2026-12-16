@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+html,body,#root{height:100%;margin:0;color:#0f172a;font-family:Inter,system-ui,sans-serif}
+.faixa input{position:absolute;inset:0;width:100%;height:100%;margin:0;appearance:none;background:transparent;pointer-events:none}
+.faixa input::-webkit-slider-thumb{appearance:none;pointer-events:auto;width:18px;height:18px;border-radius:50%;background:#0F4C5C;border:2px solid #fff;box-shadow:0 0 0 1px #0F4C5C;cursor:pointer}
+.faixa input::-moz-range-thumb{pointer-events:auto;width:14px;height:14px;border-radius:50%;background:#0F4C5C;border:2px solid #fff;cursor:pointer}
+.faixa input{outline:none}
+.faixa input:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px rgba(15,76,92,.35)}
+.faixa input:focus-visible::-moz-range-thumb{box-shadow:0 0 0 3px rgba(15,76,92,.35)}
+@media (pointer:coarse){.faixa{height:2rem}.faixa input::-webkit-slider-thumb{width:28px;height:28px}.faixa input::-moz-range-thumb{width:24px;height:24px}}
